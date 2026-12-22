@@ -1,0 +1,19 @@
+match,state,outs,bases,players,pass_2024,pass_2025,overlap,expected_random_overlap,random_overlap_ge_observed,names
+base,away_tied_top_9,1,4,27,4,5,0,0.7407407407407407,1.0,
+base,home_down_0,1,0,27,0,0,0,0.0,1.0,
+base,home_down_0,1,4,27,6,9,2,2.0,0.6767811898246681,Marcell Ozuna | Ryan McMahon
+base,home_down_0,1,5,27,3,7,0,0.7777777777777778,1.0,
+base,home_down_0,1,6,27,6,9,2,2.0,0.6767811898246681,Marcell Ozuna | Ryan McMahon
+base,home_down_0,1,7,27,3,3,0,0.3333333333333333,1.0,
+base,home_down_0,2,4,27,1,1,0,0.037037037037037035,1.0,
+base,home_down_1,1,4,27,3,1,0,0.1111111111111111,1.0,
+base,home_down_2,1,4,27,0,0,0,0.0,1.0,
+tight,away_tied_top_9,1,4,27,2,7,0,0.5185185185185185,1.0,
+tight,home_down_0,1,0,27,0,0,0,0.0,1.0,
+tight,home_down_0,1,4,27,4,8,0,1.1851851851851851,1.0,
+tight,home_down_0,1,5,27,4,7,0,1.037037037037037,1.0,
+tight,home_down_0,1,6,27,4,8,0,1.1851851851851851,1.0,
+tight,home_down_0,1,7,27,1,5,0,0.18518518518518517,1.0,
+tight,home_down_0,2,4,27,0,2,0,0.0,1.0,
+tight,home_down_1,1,4,27,2,4,0,0.2962962962962963,1.0,
+tight,home_down_2,1,4,27,0,0,0,0.0,1.0,

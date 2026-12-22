@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.retrosheet.org/downloads/plays/2022plays.zip",
+  "retrieved_at_utc": "2026-12-17T22:14:53.945245+00:00",
+  "http_last_modified": "Fri, 11 Dec 2026 18:23:42 GMT",
+  "http_etag": "\"7111b7-6625fcab8a5bb\"",
+  "bytes": 7410103,
+  "sha256": "f4a020d13b25551b221981345faaba25a48e9ea9fa2cd1a058b7aef54e991ab8",
+  "members": [
+    {
+      "name": "2022plays.csv",
+      "bytes": 108323608
+    }
+  ],
+  "attempt": 1
+}

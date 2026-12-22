@@ -1,0 +1,155 @@
+year,turn_id,pitchless_intentional_walk,n_component_plays,pitch_sequence,batter_id,n,admin,tracked,speeds,labels,name,evidence,flag_conflict,in_thirty,strict_sequence
+2024,ANA202406250:074,True,1,.VVVV,adelj001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Jo Adell,administrative_only,False,False,False
+2024,ANA202408180:019,True,1,VVVV,ozunm001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Marcell Ozuna,administrative_only,False,False,True
+2024,ANA202408180:057,True,1,VVVV,olsom001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Matt Olson,administrative_only,False,False,True
+2024,ARI202406290:035,False,1,.B*B*BV,walkc002,4,1,3,82.4 94.6 87.5,ball blocked_ball blocked_ball automatic_ball,Christian Walker,tracked_pitch,False,False,False
+2024,ARI202407110:060,True,2,.BBB.V,walkc002,4,1,3,93.6 84.4 85.5,ball ball ball automatic_ball,Christian Walker,tracked_pitch,True,False,False
+2024,ARI202407120:074,True,2,B>*B.VV,walkc002,4,2,2,89.1 88.2,ball blocked_ball automatic_ball automatic_ball,Christian Walker,tracked_pitch,True,False,False
+2024,ARI202407280:070,True,2,SB.VVV,cruzo001,5,3,2,87.5 88.4,swinging_strike ball automatic_ball automatic_ball automatic_ball,Oneil Cruz,tracked_pitch,True,False,False
+2024,ARI202408300:061,True,1,VVVV,hernt002,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Teoscar Hernandez,administrative_only,False,False,True
+2024,ATL202404270:069,True,1,...VVVV,ozunm001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Marcell Ozuna,administrative_only,False,False,False
+2024,ATL202405070:066,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2024,ATL202406170:058,True,1,VVVV,greer003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Riley Greene,administrative_only,False,False,True
+2024,ATL202406290:069,True,1,VVVV,cruzo001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Oneil Cruz,administrative_only,False,False,True
+2024,ATL202408020:062,True,1,VVVV,olsom001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Matt Olson,administrative_only,False,False,True
+2024,ATL202409080:087,True,1,VVVV,olsom001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Matt Olson,administrative_only,False,False,True
+2024,BOS202404280:049,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2024,BOS202405260:064,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2024,BOS202405300:036,True,1,VVVV,greer003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Riley Greene,administrative_only,False,False,True
+2024,BOS202406050:040,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2024,BOS202408120:045,False,1,.BBBV,dever001,4,1,3,91.7 91.2 92.0,ball ball ball automatic_ball,Rafael Devers,tracked_pitch,False,False,False
+2024,BOS202408140:068,True,2,.VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,False
+2024,CHA202406300:079,True,1,VVVV,mcmar001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Ryan McMahon,administrative_only,False,False,True
+2024,CHN202408160:050,True,2,BB>B+3.V,crowp001,4,1,3,95.2 94.7 84.8,ball ball ball automatic_ball,Pete Crow-Armstrong,tracked_pitch,True,False,False
+2024,CIN202406090:071,True,1,VVVV,happi001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Ian Happ,administrative_only,False,False,True
+2024,CIN202408270:040,True,1,VVVV,rookb001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Brent Rooker,administrative_only,False,False,True
+2024,COL202404230:043,False,1,BVVV,mcmar001,4,3,1,85.8,ball automatic_ball automatic_ball automatic_ball,Ryan McMahon,tracked_pitch,False,False,False
+2024,COL202407190:062,True,1,VVVV,mcmar001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Ryan McMahon,administrative_only,False,False,True
+2024,COL202409160:065,True,2,>B.VVV,mcmar001,4,3,1,90.4,ball automatic_ball automatic_ball automatic_ball,Ryan McMahon,tracked_pitch,True,False,False
+2024,DET202404131:075,False,2,...BBBV,greer003,4,1,3,85.6 86.0 86.2,ball ball ball automatic_ball,Riley Greene,tracked_pitch,False,False,False
+2024,HOU202404170:079,True,1,VVVV,olsom001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Matt Olson,administrative_only,False,False,True
+2024,KCA202408050:069,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2024,KCA202408060:038,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2024,KCA202408200:070,False,1,*BVVV,netoz001,4,3,1,86.9,blocked_ball automatic_ball automatic_ball automatic_ball,Zach Neto,tracked_pitch,False,False,False
+2024,LAN202406010:061,True,1,VVVV,hernt002,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Teoscar Hernandez,administrative_only,False,False,True
+2024,LAN202407040:041,True,1,VVVV,walkc002,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Christian Walker,administrative_only,False,False,True
+2024,LAN202407070:077,True,1,VVVV,adamw002,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Willy Adames,administrative_only,False,False,True
+2024,LAN202407200:036,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2024,LAN202409260:059,True,1,VVVV,hernt002,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Teoscar Hernandez,administrative_only,False,False,True
+2024,MIA202403280:085,True,1,..VVVV,chisj001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Jazz Chisholm Jr.,administrative_only,False,False,False
+2024,MIA202403280:096,True,1,VVVV,cruzo001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Oneil Cruz,administrative_only,False,False,True
+2024,MIA202405200:078,True,1,VVVV,chisj001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Jazz Chisholm Jr.,administrative_only,False,False,True
+2024,MIA202405310:065,True,1,VVVV,chisj001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Jazz Chisholm Jr.,administrative_only,False,False,True
+2024,MIA202406170:079,True,1,VVVV,chisj001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Jazz Chisholm Jr.,administrative_only,False,False,True
+2024,MIA202407040:074,True,1,VVVV,chisj001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Jazz Chisholm Jr.,administrative_only,False,False,True
+2024,MIA202407040:079,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2024,MIA202407040:092,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2024,MIL202405280:061,True,1,VVVV,buscm003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Michael Busch,administrative_only,False,False,True
+2024,MIL202406160:073,True,1,VVVV,delae003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Elly De La Cruz,administrative_only,False,False,True
+2024,MIL202408110:054,True,1,VVVV,delae003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Elly De La Cruz,administrative_only,False,False,True
+2024,MIL202409040:065,True,1,VVVV,adamw002,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Willy Adames,administrative_only,False,False,True
+2024,MIN202407200:082,True,1,VVVV,adamw002,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Willy Adames,administrative_only,False,False,True
+2024,NYA202407050:077,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2024,NYA202409140:024,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2024,NYN202404280:075,True,1,VVVV,alonp001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Pete Alonso,administrative_only,False,False,True
+2024,NYN202406300:078,True,1,VVVV,alonp001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Pete Alonso,administrative_only,False,False,True
+2024,NYN202407250:068,True,1,VVVV,alonp001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Pete Alonso,administrative_only,False,False,True
+2024,OAK202404120:072,True,1,...VVVV,langs001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Shea Langeliers,administrative_only,False,False,False
+2024,OAK202405082:057,True,1,VVVV,garca005,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Adolis Garcia,administrative_only,False,False,True
+2024,OAK202405082:098,True,2,.VVVV,rookb001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Brent Rooker,administrative_only,False,False,False
+2024,OAK202407200:061,False,1,FBB*BV,rookb001,5,1,4,90.7 91.2 81.4 91.0,foul ball ball blocked_ball automatic_ball,Brent Rooker,tracked_pitch,False,False,False
+2024,OAK202408240:059,True,1,VVVV,rookb001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Brent Rooker,administrative_only,False,False,True
+2024,PHI202405180:076,True,1,.VVVV,schwk001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Kyle Schwarber,administrative_only,False,False,False
+2024,PHI202407300:078,False,2,B.BVV,schwk001,4,2,2,86.1 83.7,ball ball automatic_ball automatic_ball,Kyle Schwarber,tracked_pitch,False,False,False
+2024,PHI202408160:076,False,1,BB*BV,schwk001,4,1,3,98.3 87.5 88.5,ball ball blocked_ball automatic_ball,Kyle Schwarber,tracked_pitch,False,False,False
+2024,PIT202405040:063,True,1,VVVV,cruzo001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Oneil Cruz,administrative_only,False,False,True
+2024,PIT202408280:091,True,2,B>B.VV,crowp001,4,2,2,92.1 97.8,ball ball automatic_ball automatic_ball,Pete Crow-Armstrong,tracked_pitch,True,False,False
+2024,PIT202409071:067,False,1,BBVV,woodj004,4,2,2,76.8 96.5,ball ball automatic_ball automatic_ball,James Wood,tracked_pitch,False,False,False
+2024,SEA202404300:061,True,1,VVVV,olsom001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Matt Olson,administrative_only,False,False,True
+2024,SEA202405110:057,True,1,.VVVV,langs001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Shea Langeliers,administrative_only,False,False,False
+2024,SFN202405280:071,True,1,VVVV,schwk001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Kyle Schwarber,administrative_only,False,False,True
+2024,TBA202405040:057,False,1,B*BVV,alonp001,4,2,2,79.4 84.2,ball blocked_ball automatic_ball automatic_ball,Pete Alonso,tracked_pitch,False,False,False
+2024,TBA202405210:058,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2024,TEX202407230:060,True,1,VVVV,garca005,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Adolis Garcia,administrative_only,False,False,True
+2024,TEX202408200:059,True,1,VVVV,cruzo001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Oneil Cruz,administrative_only,False,False,True
+2025,ANA202506100:074,True,1,VVVV,netoz001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Zach Neto,administrative_only,False,False,True
+2025,ANA202506270:088,True,1,VVVV,woodj004,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,James Wood,administrative_only,False,False,True
+2025,ANA202506290:038,True,1,VVVV,woodj004,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,James Wood,administrative_only,False,False,True
+2025,ANA202506290:056,True,1,.VVVV,woodj004,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,James Wood,administrative_only,False,False,False
+2025,ANA202506290:072,True,1,VVVV,woodj004,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,James Wood,administrative_only,False,False,True
+2025,ANA202506290:089,True,1,VVVV,woodj004,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,James Wood,administrative_only,False,False,True
+2025,ANA202507070:076,True,1,VVVV,netoz001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Zach Neto,administrative_only,False,True,True
+2025,ANA202508110:071,True,1,VVVV,netoz001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Zach Neto,administrative_only,False,False,True
+2025,ANA202508120:077,True,2,.VVVV,netoz001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Zach Neto,administrative_only,False,True,False
+2025,ANA202509070:066,True,1,VVVV,netoz001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Zach Neto,administrative_only,False,False,True
+2025,ARI202503300:076,True,1,VVVV,suare001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Eugenio Suarez,administrative_only,False,False,True
+2025,ARI202505180:063,True,1,VVVV,mcmar001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Ryan McMahon,administrative_only,False,True,True
+2025,ATH202505050:097,True,1,VVVV,langs001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Shea Langeliers,administrative_only,False,False,True
+2025,ATH202507050:048,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2025,ATH202507120:060,False,1,BBVV,rookb001,4,2,2,89.8 90.5,ball ball automatic_ball automatic_ball,Brent Rooker,tracked_pitch,False,False,False
+2025,ATH202507130:055,True,1,VVVV,rookb001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Brent Rooker,administrative_only,False,False,True
+2025,ATL202507010:041,False,1,*BBBV,olsom001,4,1,3,82.8 90.4 90.5,blocked_ball ball ball automatic_ball,Matt Olson,tracked_pitch,False,False,False
+2025,BAL202505170:071,True,1,VVVV,woodj004,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,James Wood,administrative_only,False,False,True
+2025,BAL202507080:040,True,1,VVVV,alonp001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Pete Alonso,administrative_only,False,False,True
+2025,BAL202509210:061,False,2,B.BVV,chisj001,4,2,2,85.8 86.8,ball ball automatic_ball automatic_ball,Jazz Chisholm Jr.,tracked_pitch,False,False,False
+2025,BOS202504190:076,True,2,FB.VVV,dever001,5,3,2,86.8 96.2,foul ball automatic_ball automatic_ball automatic_ball,Rafael Devers,tracked_pitch,True,False,False
+2025,BOS202506030:075,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2025,BOS202506090:092,False,1,BVVV,dever001,4,3,1,91.7,ball automatic_ball automatic_ball automatic_ball,Rafael Devers,tracked_pitch,False,False,False
+2025,BOS202506130:072,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2025,CHA202504120:052,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2025,CHA202506050:063,True,2,SBBB.V,torks001,5,1,4,86.9 96.3 95.7 81.1,swinging_strike ball ball ball automatic_ball,Spencer Torkelson,tracked_pitch,True,False,False
+2025,CHN202506010:058,False,1,*BBBV,buscm003,4,1,3,87.1 95.5 86.0,blocked_ball ball ball automatic_ball,Michael Busch,tracked_pitch,False,False,False
+2025,CHN202508160:063,True,1,VVVV,happi001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Ian Happ,administrative_only,False,False,True
+2025,CHN202509270:067,True,1,VVVV,buscm003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Michael Busch,administrative_only,False,False,True
+2025,CIN202506030:059,False,1,*BBVV,delae003,4,2,2,83.1 83.8,blocked_ball ball automatic_ball automatic_ball,Elly De La Cruz,tracked_pitch,False,False,False
+2025,CIN202507110:043,True,1,VVVV,delae003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Elly De La Cruz,administrative_only,False,False,True
+2025,CIN202507110:058,True,1,VVVV,delae003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Elly De La Cruz,administrative_only,False,False,True
+2025,CIN202507110:076,True,1,VVVV,delae003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Elly De La Cruz,administrative_only,False,False,True
+2025,CIN202508010:044,True,1,VVVV,delae003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Elly De La Cruz,administrative_only,False,False,True
+2025,CIN202508170:074,True,1,VVVV,delae003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Elly De La Cruz,administrative_only,False,True,True
+2025,CLE202506100:053,True,1,VVVV,delae003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Elly De La Cruz,administrative_only,False,False,True
+2025,CLE202507190:036,True,1,VVVV,rookb001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Brent Rooker,administrative_only,False,False,True
+2025,COL202508300:039,True,1,VVVV,crowp001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Pete Crow-Armstrong,administrative_only,False,False,True
+2025,DET202504200:082,True,1,VVVV,greer003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Riley Greene,administrative_only,False,False,True
+2025,DET202504210:074,True,1,VVVV,torks001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Spencer Torkelson,administrative_only,False,False,True
+2025,DET202505130:063,True,1,VVVV,torks001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Spencer Torkelson,administrative_only,False,False,True
+2025,DET202505260:041,True,1,VVVV,torks001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Spencer Torkelson,administrative_only,False,False,True
+2025,DET202506130:059,True,1,VVVV,torks001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Spencer Torkelson,administrative_only,False,False,True
+2025,HOU202508160:095,True,1,VVVV,walkc002,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Christian Walker,administrative_only,False,True,True
+2025,KCA202505110:053,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2025,KCA202505270:059,True,1,VVVV,delae003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Elly De La Cruz,administrative_only,False,False,True
+2025,KCA202507130:004,False,1,BB*BV,alonp001,4,1,3,83.0 88.9 82.1,ball ball blocked_ball automatic_ball,Pete Alonso,tracked_pitch,False,False,False
+2025,LAN202506210:035,True,1,VVVV,woodj004,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,James Wood,administrative_only,False,False,True
+2025,LAN202509210:055,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2025,MIA202503290:077,True,1,...VVVV,cruzo001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Oneil Cruz,administrative_only,False,False,False
+2025,MIA202504230:069,True,1,VVVV,delae003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Elly De La Cruz,administrative_only,False,False,True
+2025,MIA202506210:072,True,2,B.VVV,ozunm001,4,3,1,81.2,ball automatic_ball automatic_ball automatic_ball,Marcell Ozuna,tracked_pitch,True,False,False
+2025,MIL202505260:073,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2025,NYA202509090:054,True,1,VVVV,torks001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Spencer Torkelson,administrative_only,False,False,True
+2025,NYN202504040:044,True,1,VVVV,alonp001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Pete Alonso,administrative_only,False,False,True
+2025,NYN202505260:065,True,1,.VVVV,alonp001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Pete Alonso,administrative_only,False,False,False
+2025,NYN202509200:075,False,2,>B.BVV,alonp001,4,2,2,98.7 90.4,ball ball automatic_ball automatic_ball,Pete Alonso,tracked_pitch,False,False,False
+2025,PHI202504040:053,True,1,.VVVV,schwk001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Kyle Schwarber,administrative_only,False,False,False
+2025,PHI202505030:037,True,1,VVVV,schwk001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Kyle Schwarber,administrative_only,False,False,True
+2025,PHI202506090:077,True,1,..VVVV,schwk001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Kyle Schwarber,administrative_only,False,False,False
+2025,PHI202506150:021,True,1,VVVV,schwk001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Kyle Schwarber,administrative_only,False,False,True
+2025,PHI202509230:078,True,1,VVVV,schwk001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Kyle Schwarber,administrative_only,False,False,True
+2025,PIT202504060:080,True,1,VVVV,cruzo001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Oneil Cruz,administrative_only,False,False,True
+2025,PIT202505100:079,True,1,VVVV,ozunm001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Marcell Ozuna,administrative_only,False,False,True
+2025,PIT202505250:073,True,1,VVVV,cruzo001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Oneil Cruz,administrative_only,False,False,True
+2025,PIT202506080:064,True,1,VVVV,schwk001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Kyle Schwarber,administrative_only,False,False,True
+2025,PIT202506300:038,False,1,BBVV,cruzo001,4,2,2,87.4 88.3,ball ball automatic_ball automatic_ball,Oneil Cruz,tracked_pitch,False,False,False
+2025,PIT202509160:049,True,1,VVVV,happi001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Ian Happ,administrative_only,False,False,True
+2025,SEA202505290:074,True,1,VVVV,woodj004,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,James Wood,administrative_only,False,False,True
+2025,SEA202507180:062,False,2,>*B.BVV,arozr001,4,2,2,89.1 89.0,blocked_ball ball automatic_ball automatic_ball,Randy Arozarena,tracked_pitch,False,False,False
+2025,SEA202508230:071,True,1,VVVV,rookb001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Brent Rooker,administrative_only,False,False,True
+2025,SEA202509110:096,True,1,VVVV,netoz001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Zach Neto,administrative_only,False,False,True
+2025,SEA202509110:099,True,1,VVVV,suare001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Eugenio Suarez,administrative_only,False,False,True
+2025,SFN202504070:055,True,1,VVVV,delae003,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Elly De La Cruz,administrative_only,False,False,True
+2025,SFN202506020:063,True,1,VVVV,adamw002,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Willy Adames,administrative_only,False,False,True
+2025,SFN202506070:055,True,1,VVVV,olsom001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Matt Olson,administrative_only,False,False,True
+2025,SFN202509120:066,True,1,.VVVV,adamw002,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Willy Adames,administrative_only,False,True,False
+2025,SFN202509240:071,True,1,VVVV,dever001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Rafael Devers,administrative_only,False,False,True
+2025,SLN202503310:078,False,1,BVVV,wardt002,4,3,1,89.0,ball automatic_ball automatic_ball automatic_ball,Taylor Ward,tracked_pitch,False,True,False
+2025,TEX202506290:077,True,1,VVVV,arozr001,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Randy Arozarena,administrative_only,False,True,True
+2025,TEX202509240:052,True,1,..VVVV,garca005,4,4,0,,automatic_ball automatic_ball automatic_ball automatic_ball,Adolis Garcia,administrative_only,False,False,False

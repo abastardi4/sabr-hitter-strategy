@@ -1,0 +1,26 @@
+{
+  "configured_draws": 200,
+  "completed_draws": 200,
+  "failed_draws": 0,
+  "uncertainty_kind": "conditional_model_based_scenario_bootstrap",
+  "identified_outcome_response": false,
+  "action_intent_observed": false,
+  "null_response_plausible": true,
+  "operational_gain_wp": 0.0,
+  "n_frozen_query_scenarios": 1890,
+  "runtime_seconds": 1561.92605875,
+  "n_independent_development_games": 22758,
+  "estimated_components_refit": [
+    "hoa_count_prior",
+    "hoa_player_context",
+    "opponent_history",
+    "joint_transitions",
+    "same_half_continuation",
+    "win_feature_scaling",
+    "win_model"
+  ],
+  "unstable_interval_rows": 35,
+  "interpretation": "Paired game-level refits quantify sampling variation of fixed conditional scenarios; intervals do not identify an unobserved action response. Signed losses remain in the draws. No-execution remains credible and all operational increments are zero.",
+  "decision_boundary_unresolved_rows": 35,
+  "precision_scope": "Marginal WP intervals only; boundary diagnostics evaluated from preserved 200 draws. No refits repeated."
+}

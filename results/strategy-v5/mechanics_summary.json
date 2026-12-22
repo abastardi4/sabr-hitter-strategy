@@ -1,0 +1,30 @@
+{
+  "league_pitch_rows": 1424426,
+  "context_valid_swing_rows": 679286,
+  "development_swings": 340277,
+  "later_swings": 339009,
+  "league_players": 786,
+  "cohort_players": 27,
+  "personal_contact_promoted": false,
+  "personal_contact_reason": "Prior personal contact profiles worsen one-run MSE in both evaluated seasons.",
+  "mechanical_response_identifies_instruction_effect": false,
+  "uncertainty_scope": "Game-cluster linearization with fitted weighting functions held fixed; not a full nuisance-refit interval.",
+  "development_prediction": "Game-grouped cross-fitting; later predictions use a model fitted only to 2024 swings.",
+  "propensity_fit": {
+    "solver": "lbfgs",
+    "propensity_C": 1.0,
+    "max_iter": 600,
+    "tol": 0.0001,
+    "folds": 3,
+    "fold_iterations": [
+      119,
+      140,
+      133
+    ],
+    "full_fit_iterations": 117,
+    "platform": "macOS-14.7.1-arm64-arm-64bit-Mach-O",
+    "omp_num_threads": "2",
+    "openblas_num_threads": "1"
+  },
+  "cohort_supported_both_years": 23
+}

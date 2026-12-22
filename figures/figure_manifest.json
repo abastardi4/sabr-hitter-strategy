@@ -1,0 +1,47 @@
+{
+  "generator": "src/sabr_strategy/report.py",
+  "generated_at_utc": "2026-12-18T18:43:03.908565+00:00",
+  "figures": [
+    "analysis_flow",
+    "scenario_state_comparison",
+    "contact_power_frontier",
+    "mechanical_capacity",
+    "cohort_population",
+    "win_calibration",
+    "opportunity_mix"
+  ],
+  "inputs": [
+    {
+      "path": "config.json",
+      "sha256": "4bbaada4aac441fd0f3389454738d1fd47eab5a0abcf296c1f74de05a05eab77"
+    },
+    {
+      "path": "results/summary.json",
+      "sha256": "dfdee899a167d35c85f1af0e856cc104c2779bf33dfd921d86265c21cf832817"
+    },
+    {
+      "path": "results/model_validation.json",
+      "sha256": "f0458c33feec06e231315009d61f1b84abd76542186d834e0823f8806b86e35d"
+    },
+    {
+      "path": "results/action_values.parquet",
+      "sha256": "d24dec6a443fd4c5873211899c158c4b480e7268209bbd69027bbf62d4967e37"
+    },
+    {
+      "path": "results/frontiers.parquet",
+      "sha256": "b1930824511abae66357934f25d617ce0de6f9660cdbbb0640b7102cb40f420e"
+    },
+    {
+      "path": "results/capacity.csv",
+      "sha256": "78eb9e99216c6219c02e5d741681f353d8bbe2993a88ea39f56e8a120d927a75"
+    },
+    {
+      "path": "results/cohort_profiles.csv",
+      "sha256": "8a1794a59cc292e7be6ae1605301794a44b487c94a5398a5a86ee0f3d7384768"
+    },
+    {
+      "path": "results/uncertainty_summary.json",
+      "sha256": "7dc10cf5d4f9597f680739929bf276e1067e696488289df88d4076e78d27e2a7"
+    }
+  ]
+}

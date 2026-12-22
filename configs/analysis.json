@@ -1,0 +1,66 @@
+{
+  "schema_version": "3.0",
+  "evaluation_year": 2025,
+  "development_year": 2024,
+  "seed": 20261221,
+  "threshold_wp": 0.003,
+  "threshold_curve": [
+    0,
+    0.001,
+    0.003,
+    0.005,
+    0.01
+  ],
+  "attempt_cost_wp": 0.0,
+  "research_status": "retrospective_reuse_2024_and_2025",
+  "primary_action": "shorten_preserve_plane",
+  "primary_dose": {
+    "k_drop": 0.02,
+    "hr_loss": 0.005
+  },
+  "cohort": {
+    "Adolis Garcia": 666969,
+    "Brent Rooker": 667670,
+    "Christian Walker": 572233,
+    "Elly De La Cruz": 682829,
+    "Eugenio Suarez": 553993,
+    "Ian Happ": 664023,
+    "James Wood": 695578,
+    "Jazz Chisholm Jr.": 665862,
+    "Jo Adell": 666176,
+    "Kyle Schwarber": 656941,
+    "Lawrence Butler": 671732,
+    "Marcell Ozuna": 542303,
+    "Matt Olson": 621566,
+    "Michael Busch": 683737,
+    "Oneil Cruz": 665833,
+    "Pete Alonso": 624413,
+    "Pete Crow-Armstrong": 691718,
+    "Rafael Devers": 646240,
+    "Randy Arozarena": 668227,
+    "Riley Greene": 682985,
+    "Ryan McMahon": 641857,
+    "Shea Langeliers": 669127,
+    "Spencer Torkelson": 679529,
+    "Taylor Ward": 621493,
+    "Teoscar Hernandez": 606192,
+    "Willy Adames": 642715,
+    "Zach Neto": 687263
+  },
+  "mechanics": {
+    "folds": 3,
+    "propensity_C": 1.0,
+    "minimum_ess": 30,
+    "minimum_coverage": 0.3,
+    "maximum_absolute_smd": 0.25,
+    "minimum_games": 10,
+    "interval_level": 0.9,
+    "equivalence_angle_degrees": 1.0,
+    "swing_length_delta_feet": -0.05
+  },
+  "bootstrap": {
+    "scope": "optional_full_refit_conditional_scenario",
+    "draws": 200,
+    "seed": 20261221
+  }
+}

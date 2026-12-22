@@ -1,0 +1,10 @@
+{
+  "source_url": null,
+  "retrieved_at_utc": null,
+  "http_last_modified": null,
+  "http_etag": null,
+  "bytes": 13798680,
+  "sha256": "5686e1791d8dba0de45abe557f071be08b40f8226687a65f0c759c167ad5e300",
+  "format_reference": "https://www.retrosheet.org/eventfile.htm",
+  "provenance_note": "Retained supplied raw-event archive; original retrieval URL and time are unknown. The format reference is not an acquisition URL."
+}

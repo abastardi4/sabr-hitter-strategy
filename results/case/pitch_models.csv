@@ -1,0 +1,11 @@
+population,model,features,train_n,test_n,games,log_loss,brier
+physical_record,no_strikes,hand + balls + inning_band + inning_topbot + base_mask + lead + outs_when_up + batter,64518,69132,1954,1.5040105146261076,0.7523372297925336
+physical_record,strikes,hand + balls + inning_band + inning_topbot + base_mask + lead + outs_when_up + batter + strikes,64518,69132,1954,1.4714283692042658,0.7415319396854019
+physical_record,full_count,hand + balls + inning_band + inning_topbot + base_mask + lead + outs_when_up + batter + strikes + count_id,64518,69132,1954,1.4691029625378316,0.7406361626974631
+physical_record,hitter_interaction,hand + balls + inning_band + inning_topbot + base_mask + lead + outs_when_up + batter + strikes + count_id + hitter_strike,64518,69132,1954,1.4688610712276935,0.74060127058446
+physical_record,no_hitter,hand + balls + inning_band + inning_topbot + base_mask + lead + outs_when_up + strikes + count_id,64518,69132,1954,1.4727299598052797,0.7418260905851868
+swing_conditional,no_strikes,hand + balls + inning_band + inning_topbot + base_mask + lead + outs_when_up + batter,30283,32352,1954,1.0862040011855194,0.6585118044806426
+swing_conditional,strikes,hand + balls + inning_band + inning_topbot + base_mask + lead + outs_when_up + batter + strikes,30283,32352,1954,1.0861741310657034,0.6584952531198365
+swing_conditional,full_count,hand + balls + inning_band + inning_topbot + base_mask + lead + outs_when_up + batter + strikes + count_id,30283,32352,1954,1.0864101074596038,0.6586468996883736
+swing_conditional,hitter_interaction,hand + balls + inning_band + inning_topbot + base_mask + lead + outs_when_up + batter + strikes + count_id + hitter_strike,30283,32352,1954,1.0867779259000343,0.6588870373534728
+swing_conditional,no_hitter,hand + balls + inning_band + inning_topbot + base_mask + lead + outs_when_up + strikes + count_id,30283,32352,1954,1.0871646768244965,0.6592067568731843

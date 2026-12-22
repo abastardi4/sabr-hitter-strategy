@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sabr-hitter-strategy"
+version = "3.0.0"
+description = "State-aware baseball hitting strategy, legal play valuation, and contact-power break-even analysis"
+requires-python = ">=3.14,<3.15"
+readme = "README.md"
+authors = [{name = "Anthony Bastardi"}]
+dependencies = [
+  "numpy==2.4.2", "pandas==3.0.1", "pyarrow==23.0.1", "scipy==1.17.1",
+  "scikit-learn==1.8.0", "joblib==1.5.3", "requests==2.32.5",
+  "matplotlib==3.10.8", "threadpoolctl==3.6.0"
+]
+
+[project.optional-dependencies]
+download = ["pybaseball==2.2.7"]
+dev = ["ruff==0.17.8"]
+
+[project.scripts]
+sabr-strategy = "sabr_strategy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"sabr_strategy.visualization" = ["*.html"]
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82"]

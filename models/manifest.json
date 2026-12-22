@@ -1,0 +1,11 @@
+{
+  "fitted_forecast": {
+    "path": "results/model.joblib",
+    "sha256": "6bbd81a62a6c404d898d2a66d66a89b7c9315da30653d0c2cad692785d8017f2",
+    "training_cutoff": "2024-12-31",
+    "original_fit_receipt": "results/fit_inputs.json",
+    "original_source_archive": "baselines/e50f7b1/source",
+    "loader": "sabr_strategy.models exports preserve class lookup compatibility"
+  },
+  "intervention_model": "No identified intervention-response model; conditional response and delivery specifications are in configs."
+}

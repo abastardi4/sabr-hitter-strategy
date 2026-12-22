@@ -1,0 +1,402 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-12-17T22:20:07.835275+00:00",
+  "sources": [
+    {
+      "year": 2015,
+      "kind": "gamelogs",
+      "path": "data/raw/retrosheet/2015_gamelogs.zip",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2015.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:28.378724+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:37 GMT",
+      "http_etag": "\"6de13-662608b830644\"",
+      "bytes": 450067,
+      "sha256": "9fad3bb8e21f86100befdadb3718c2d566097fef47b72b91ca82164b7fef3bdd",
+      "members": [
+        {
+          "name": "gl2015.txt",
+          "bytes": 2649839
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2015,
+      "kind": "plays",
+      "path": "data/raw/retrosheet/2015_plays.zip",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2015plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:40.822629+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:29 GMT",
+      "http_etag": "\"73fb6f-6625fc9ea93ea\"",
+      "bytes": 7601007,
+      "sha256": "d66cba331b1ba4fcdca89ec23b605a78335c3a2ffa1268371cbfe485767bbf0b",
+      "members": [
+        {
+          "name": "2015plays.csv",
+          "bytes": 110802696
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2016,
+      "kind": "gamelogs",
+      "path": "data/raw/retrosheet/2016_gamelogs.zip",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2016.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:28.843558+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:37 GMT",
+      "http_etag": "\"6e1ef-662608b847d2b\"",
+      "bytes": 451055,
+      "sha256": "b351aec3dbed67b0fda80ad4c9c460b12ee5e1540882c76408874188a453f0e9",
+      "members": [
+        {
+          "name": "gl2016.txt",
+          "bytes": 2648533
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2016,
+      "kind": "plays",
+      "path": "data/raw/retrosheet/2016_plays.zip",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2016plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:35.059470+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:30 GMT",
+      "http_etag": "\"74a60d-6625fc9fd73dd\"",
+      "bytes": 7644685,
+      "sha256": "5abd09547a4a308a31158583378413e549eb1cd7b11c44304b4a6ac629cc6bcc",
+      "members": [
+        {
+          "name": "2016plays.csv",
+          "bytes": 111335074
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2017,
+      "kind": "gamelogs",
+      "path": "data/raw/retrosheet/2017_gamelogs.zip",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2017.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:35.514885+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:38 GMT",
+      "http_etag": "\"6e1d2-662608b8ed989\"",
+      "bytes": 451026,
+      "sha256": "c1d0097e289e5fd7ad09ef927fe28f580b96d60f450bea8001ae44b7f79bce8e",
+      "members": [
+        {
+          "name": "gl2017.txt",
+          "bytes": 2646442
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2017,
+      "kind": "plays",
+      "path": "data/raw/retrosheet/2017_plays.zip",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2017plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:40.963213+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:31 GMT",
+      "http_etag": "\"7553e1-6625fca10f021\"",
+      "bytes": 7689185,
+      "sha256": "009979641545d8aacb804d7124c0e0da792b9e56d03c84e7d09314bd19037049",
+      "members": [
+        {
+          "name": "2017plays.csv",
+          "bytes": 111864614
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2018,
+      "kind": "gamelogs",
+      "path": "data/raw/retrosheet/2018_gamelogs.zip",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2018.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:39.407423+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:38 GMT",
+      "http_etag": "\"70f58-662608b9161f8\"",
+      "bytes": 462680,
+      "sha256": "c4fcee080f4918cee31083b8a4aae7b77d4fd5df33ced8b36303a683a27395cf",
+      "members": [
+        {
+          "name": "gl2018.txt",
+          "bytes": 2652041
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2018,
+      "kind": "plays",
+      "path": "data/raw/retrosheet/2018_plays.zip",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2018plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:38.960898+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:33 GMT",
+      "http_etag": "\"754756-6625fca282d5a\"",
+      "bytes": 7685974,
+      "sha256": "240184bd02730ec5a1e5faf07a9e32556a7646aeac3f1fa750d303e30235a518",
+      "members": [
+        {
+          "name": "2018plays.csv",
+          "bytes": 111656046
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2019,
+      "kind": "gamelogs",
+      "path": "data/raw/retrosheet/2019_gamelogs.zip",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2019.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:41.218153+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:38 GMT",
+      "http_etag": "\"71a49-662608b9aef5b\"",
+      "bytes": 465481,
+      "sha256": "31dac78ce2b444735d74c2ec3e163ac18785273d4f307539c584f523e171af1c",
+      "members": [
+        {
+          "name": "gl2019.txt",
+          "bytes": 2646515
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2019,
+      "kind": "plays",
+      "path": "data/raw/retrosheet/2019_plays.zip",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2019plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:54.296166+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:34 GMT",
+      "http_etag": "\"75cd10-6625fca33ca05\"",
+      "bytes": 7720208,
+      "sha256": "03a06c2e561874f33e302722a3a394125f7ff07b068e6ed311db2d947e2aaa25",
+      "members": [
+        {
+          "name": "2019plays.csv",
+          "bytes": 112289691
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2020,
+      "kind": "gamelogs",
+      "path": "data/raw/retrosheet/2020_gamelogs.zip",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2020.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:42.826932+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:38 GMT",
+      "http_etag": "\"2af4a-662608b9afeec\"",
+      "bytes": 175946,
+      "sha256": "a25c9dca3083bd04820a63ac0c3045b167d2a648c3f428fa2c4732e40f027817",
+      "members": [
+        {
+          "name": "gl2020.txt",
+          "bytes": 972568
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2020,
+      "kind": "plays",
+      "path": "data/raw/retrosheet/2020_plays.zip",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2020plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:46.901714+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:34 GMT",
+      "http_etag": "\"2bbdb1-6625fca388107\"",
+      "bytes": 2866609,
+      "sha256": "63e23bfd84fa71942a6651f34c99f3ba9ba93a640f301f04dc8a28dc90c54be7",
+      "members": [
+        {
+          "name": "2020plays.csv",
+          "bytes": 41501468
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2021,
+      "kind": "gamelogs",
+      "path": "data/raw/retrosheet/2021_gamelogs.zip",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2021.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:47.487247+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:39 GMT",
+      "http_etag": "\"71959-662608baa8b76\"",
+      "bytes": 465241,
+      "sha256": "bdb747d501bff53e993c780ae4959933c69e9aea2292e109a4ed59177d44cf7a",
+      "members": [
+        {
+          "name": "gl2021.txt",
+          "bytes": 2640919
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2021,
+      "kind": "plays",
+      "path": "data/raw/retrosheet/2021_plays.zip",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2021plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:50.936884+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:35 GMT",
+      "http_etag": "\"73ab21-6625fca47e255\"",
+      "bytes": 7580449,
+      "sha256": "7c8ca4cf7b082688b2c0d2d9e6ca8e8d080ea38d5c31f5aa0508c593320181d2",
+      "members": [
+        {
+          "name": "2021plays.csv",
+          "bytes": 109717297
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2022,
+      "kind": "gamelogs",
+      "path": "data/raw/retrosheet/2022_gamelogs.zip",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2022.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:51.497296+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:40 GMT",
+      "http_etag": "\"74116-662608bb7b692\"",
+      "bytes": 475414,
+      "sha256": "5367f3a5c570eeeb92809590828cefb50741167b5f9ac81117a131ab72b736be",
+      "members": [
+        {
+          "name": "gl2022.txt",
+          "bytes": 2649142
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2022,
+      "kind": "plays",
+      "path": "data/raw/retrosheet/2022_plays.zip",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2022plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:53.945245+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:42 GMT",
+      "http_etag": "\"7111b7-6625fcab8a5bb\"",
+      "bytes": 7410103,
+      "sha256": "f4a020d13b25551b221981345faaba25a48e9ea9fa2cd1a058b7aef54e991ab8",
+      "members": [
+        {
+          "name": "2022plays.csv",
+          "bytes": 108323608
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2023,
+      "kind": "gamelogs",
+      "path": "data/raw/retrosheet/2023_gamelogs.zip",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2023.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:54.541244+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:41 GMT",
+      "http_etag": "\"73968-662608bbdec55\"",
+      "bytes": 473448,
+      "sha256": "6570abf8ecd62a541a5d7327c4da3399e698f39b38403abdde7936752132e4f5",
+      "members": [
+        {
+          "name": "gl2023.txt",
+          "bytes": 2649814
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2023,
+      "kind": "plays",
+      "path": "data/raw/retrosheet/2023_plays.zip",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2023plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:55.239617+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:36 GMT",
+      "http_etag": "\"733f1a-6625fca5beb48\"",
+      "bytes": 7552794,
+      "sha256": "c6483fca061d9d4a7c22e7cf133fd07c787cb25687db04d77382b3f462c5d143",
+      "members": [
+        {
+          "name": "2023plays.csv",
+          "bytes": 110278189
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2024,
+      "kind": "gamelogs",
+      "path": "data/raw/retrosheet/2024_gamelogs.zip",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2024.zip",
+      "retrieved_at_utc": "2026-12-17T22:10:08.855204+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:41 GMT",
+      "http_etag": "\"71bff-662608bc2ca6c\"",
+      "bytes": 465919,
+      "sha256": "262c377f70023c695d96d4992c2fcafbe4d17583a2f7f4ae12861b050aa616fc",
+      "members": [
+        {
+          "name": "gl2024.txt",
+          "bytes": 2650415
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2024,
+      "kind": "plays",
+      "path": "data/raw/retrosheet/2024_plays.zip",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2024plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:10:17.618555+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:38 GMT",
+      "http_etag": "\"727911-6625fca6fffe8\"",
+      "bytes": 7502097,
+      "sha256": "2f99c93773ec76751016600ebbed3200465afbada96fa71245c28f0658ec05c0",
+      "members": [
+        {
+          "name": "2024plays.csv",
+          "bytes": 109436911
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2025,
+      "kind": "gamelogs",
+      "path": "data/raw/retrosheet/2025_gamelogs.zip",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2025.zip",
+      "retrieved_at_utc": "2026-12-17T22:10:09.298182+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:41 GMT",
+      "http_etag": "\"71d95-662608bca7b3c\"",
+      "bytes": 466325,
+      "sha256": "ddc6dcf2aa66fa37a6b8913248971b3e954fb3063c42094569ee1aaacd83c405",
+      "members": [
+        {
+          "name": "gl2025.txt",
+          "bytes": 2650551
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "year": 2025,
+      "kind": "plays",
+      "path": "data/raw/retrosheet/2025_plays.zip",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2025plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:10:14.095820+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:39 GMT",
+      "http_etag": "\"733c22-6625fca892972\"",
+      "bytes": 7552034,
+      "sha256": "9f70525d5f6ccf5f18d9fe3705299ed6a96a1d8ace27ac9c1b8cde995bf67b92",
+      "members": [
+        {
+          "name": "2025plays.csv",
+          "bytes": 109924329
+        }
+      ],
+      "attempt": 1
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+mixture,joint_starts_any_dose,joint_starts_fixed_dose
+delivered_100,12,1
+delivered_75_null_25,4,0
+delivered_50_null_50,1,0
+delivered_75_adverse_10,6,0
+full_and_both_75_same_dose,4,0

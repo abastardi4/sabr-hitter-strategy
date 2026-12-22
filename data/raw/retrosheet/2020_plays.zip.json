@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.retrosheet.org/downloads/plays/2020plays.zip",
+  "retrieved_at_utc": "2026-12-17T22:14:46.901714+00:00",
+  "http_last_modified": "Fri, 11 Dec 2026 18:23:34 GMT",
+  "http_etag": "\"2bbdb1-6625fca388107\"",
+  "bytes": 2866609,
+  "sha256": "63e23bfd84fa71942a6651f34c99f3ba9ba93a640f301f04dc8a28dc90c54be7",
+  "members": [
+    {
+      "name": "2020plays.csv",
+      "bytes": 41501468
+    }
+  ],
+  "attempt": 1
+}

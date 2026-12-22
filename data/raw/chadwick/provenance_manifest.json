@@ -1,0 +1,190 @@
+{
+  "commit": "836c6e8ad3904d175a6efa858eccc54a59bb8b53",
+  "commit_date": null,
+  "retrieved_at_utc": "2026-12-17T22:17:10.208225+00:00",
+  "source_url": "https://github.com/chadwickbureau/register.git",
+  "resolution": "Explicit immutable Git commit; branch resolved with git ls-remote",
+  "license": "Open Data Commons Attribution License 1.0",
+  "attribution": "Chadwick Baseball Bureau Persons Register",
+  "duplicate_policy": "Fail on any duplicate linked RetroID or MLBAM ID; no name matching or arbitrary winner.",
+  "linked_rows": 24672,
+  "output_sha256": "0406e9d817c3cc8bc2cc2bca3fe6a0e0d4c038d5fe374cf16b69daae4c3a802a",
+  "sources": [
+    {
+      "path": "data/raw/chadwick/people-0.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-0.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.125944+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"0ffc6d7affcad48e0a66a5bc12cd232c08556ba6a45baf304d3b7920045b2924\"",
+      "bytes": 4271763,
+      "sha256": "e8836c40889a5ed598c38768ea89a3bee48cce1ce60f9b65f6e5c3faae8fce96",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-1.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-1.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.083267+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"e0716911184cfb43beef117bc0580bd8663975f073513056704bdf62dc1da004\"",
+      "bytes": 4278019,
+      "sha256": "0980bde52cc8250de13b4494306f3bfc03f8c31c9c9ec932a51ee85b7f54232d",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-2.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-2.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.080274+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"78abecb2f98dac696d6ab401f54dbceed5f9a1848979bacb8029ecd7c7e2b1c2\"",
+      "bytes": 4244330,
+      "sha256": "84f7ba43f41935159ae3cbc4ef6bf65e595aecd8f2e49ca081d570a00431c875",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-3.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-3.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.127457+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"47e1b3b6be5482fbf20b73c6c93045c4ae47027b688233cedb42083bfe76e898\"",
+      "bytes": 4276476,
+      "sha256": "e784bd70ef7c89f5864d2dac1a847b8f2bffbaea792de2eb83f5a40884e437b6",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-4.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-4.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.905643+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"0b05edbdd2927da7cbeb0d7f535c90cc7048864b10ab09810a80a0efc1f33376\"",
+      "bytes": 4267416,
+      "sha256": "654cc9346656cc5801a661d928f5e46247f75816ad91c4d627b49a3582002dfa",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-5.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-5.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.978126+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"ce12979d9aacf63840cf551bf965dc10498c54cd8dc2fee08a7b903aac0bc8d5\"",
+      "bytes": 4275627,
+      "sha256": "4ea551119893908d057b60cd30e1ac789bff32bb5ceef5dd9879797fa54db39b",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-6.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-6.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.851856+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"d560ee0f310cc2a656269170260ffe0a41cf1bbc3dd98ebd24ba5c8d445fcae9\"",
+      "bytes": 4248934,
+      "sha256": "5808e9cb345cb1f45ab830141feb69b801e06f6902ab5472cfcf9a7a97baeb0c",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-7.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-7.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.905680+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"c9cac43348c0e806beb23fa1ee5d2e0400f8079ddd7e55a1f34a187061dd54b2\"",
+      "bytes": 4277585,
+      "sha256": "37fd5d0eae133369523597aadd65b28daab2b2497f833e3c90d345f55d1b12ea",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-8.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-8.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:12.504130+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"ca917215ab975917c902d39dd578b31c1093c6f7e2e61b565895ef73dc92fc96\"",
+      "bytes": 4235549,
+      "sha256": "229bfd7d130350beb7eaf56ef485f9c164e18bd325917836c86aa219b137a9a8",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-9.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-9.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:12.626123+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"1a466ce96c599d9615fa765e153e980ea78f9b54cd07ccca854f350bfdd88bef\"",
+      "bytes": 4256676,
+      "sha256": "47d2e4b0e325af949a8db5c93b0d40101ee004800c938507b13519d000d63579",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-a.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-a.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:12.646490+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"66a553da38e92c0f1f2dc8eadda5d4d945caad39cb063721a88e9e3688b207b2\"",
+      "bytes": 4319000,
+      "sha256": "11273c3ccf690b01430ea94e48cd4c8a5ab496e16b1a5213506d6ecbbbece890",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-b.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-b.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:12.795927+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"9ec956768f69fd0b7ba15502a756958526db020b6cf306580bb3c5797c6cc59e\"",
+      "bytes": 4284972,
+      "sha256": "7d70e52787209621f5209e3da989e0d398d0467d4a68c4a84e42322334540821",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-c.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-c.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:13.049669+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"1dbd8158113c43f964315f85bdbd4074f032f7580c759d95716cc2b40b4b4efc\"",
+      "bytes": 4266441,
+      "sha256": "180aed099ccfb23fa8a70da5698bc25470392b28f8c01113687e09d2e6877543",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-d.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-d.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:13.212372+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"c8c321aa3c032d1322e8995b9ad789dbd13971c012cc3f182ae0e0c27d01b200\"",
+      "bytes": 4294578,
+      "sha256": "9ee6d5371b3e3228c584af599cf977ecfe77a252ac7d66dd9ef8d4a1824e3451",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-e.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-e.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:13.121209+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"54d45e205ad868456939225a8d0eb8f232323544088e73a78a2d4f20d4512780\"",
+      "bytes": 4263921,
+      "sha256": "7dec37e6c5a9a9569f98204bfc41b41d19b19f704484fba193be5877b2798b7d",
+      "members": [],
+      "attempt": 1
+    },
+    {
+      "path": "data/raw/chadwick/people-f.csv",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-f.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:13.413446+00:00",
+      "http_last_modified": null,
+      "http_etag": "W/\"a64cbc10948075e0603cd7202982568314a7f0cbca9f30c3d7273d2745d8ec04\"",
+      "bytes": 4334022,
+      "sha256": "e83fbf90393a94c66ac6969db70bb40fcb50b5fa423b20b87149e3953c860803",
+      "members": [],
+      "attempt": 1
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "same_heldout_states": true,
+  "unique_states": 7889,
+  "turn_starts": 183385,
+  "max_league_tail_bound": 5.750572851237479e-08,
+  "metrics": [
+    {
+      "population": "all",
+      "model": "stationary_league_reference",
+      "n": 183385,
+      "log_loss": 0.4647966670259455,
+      "brier": 0.15614233951558906
+    },
+    {
+      "population": "all",
+      "model": "frozen_challenger",
+      "n": 183385,
+      "log_loss": 0.4638802377987035,
+      "brier": 0.15568513391644548
+    },
+    {
+      "population": "late_close",
+      "model": "stationary_league_reference",
+      "n": 24636,
+      "log_loss": 0.3900808652783206,
+      "brier": 0.12331427336598758
+    },
+    {
+      "population": "late_close",
+      "model": "frozen_challenger",
+      "n": 24636,
+      "log_loss": 0.3920662100075966,
+      "brier": 0.12384566068978387
+    },
+    {
+      "population": "extras",
+      "model": "stationary_league_reference",
+      "n": 2366,
+      "log_loss": 0.5207625885200056,
+      "brier": 0.176104956523213
+    },
+    {
+      "population": "extras",
+      "model": "frozen_challenger",
+      "n": 2366,
+      "log_loss": 0.523440098108331,
+      "brier": 0.17749500879845675
+    },
+    {
+      "population": "two_outs",
+      "model": "stationary_league_reference",
+      "n": 58913,
+      "log_loss": 0.45231879113085316,
+      "brier": 0.15159284174648144
+    },
+    {
+      "population": "two_outs",
+      "model": "frozen_challenger",
+      "n": 58913,
+      "log_loss": 0.4518959572425972,
+      "brier": 0.15122032670215443
+    },
+    {
+      "population": "double_play_opportunity",
+      "model": "stationary_league_reference",
+      "n": 36449,
+      "log_loss": 0.470965608308532,
+      "brier": 0.15814570187698446
+    },
+    {
+      "population": "double_play_opportunity",
+      "model": "frozen_challenger",
+      "n": 36449,
+      "log_loss": 0.4706000507492377,
+      "brier": 0.1578842201366001
+    }
+  ],
+  "interpretation": "Same frozen 2025 factual starts. League reference pools development complete halves and uses stationary extra cycles; challenger selected on 2024. This comparison does not validate an unobserved action."
+}

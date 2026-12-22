@@ -1,0 +1,51 @@
+{
+  "schema_version": "3.0",
+  "dose_unit": "absolute_probability_per_turn",
+  "response_source": "declared_scenario_not_estimated_instruction_effect",
+  "k_drop_grid": [
+    0.01,
+    0.02,
+    0.04
+  ],
+  "hr_loss_grid": [
+    0.0025,
+    0.005,
+    0.01
+  ],
+  "bb_loss": 0.0,
+  "pathways": [
+    {
+      "action_id": "shorten_preserve_plane",
+      "replacement": "ordinary",
+      "status": "turn_level_scenario",
+      "instruction": "Test a shorter swing without deliberately flattening the path."
+    },
+    {
+      "action_id": "shorten_preserve_plane_air_sensitivity",
+      "replacement": "air",
+      "status": "contact_mix_sensitivity",
+      "instruction": "Air contact replacement is an assumption, not a consequence guaranteed by shortening."
+    },
+    {
+      "action_id": "shorten_flatten_plane",
+      "replacement": "ground",
+      "status": "contact_mix_sensitivity",
+      "instruction": "Test a shorter flatter path; include ground-ball and double-play consequences."
+    }
+  ],
+  "earlier_protection": {
+    "enabled": false,
+    "reason": "Selection effects require the count-process model and an identified pitch-response specification."
+  },
+  "adverse_response": "Same HR loss with zero recovered K mass; BB unchanged.",
+  "relative_k_reduction_grid": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "relative_hr_reduction_grid": [
+    0.05,
+    0.1,
+    0.2
+  ]
+}

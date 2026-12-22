@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "path": "data/raw/retrosheet_rules/2015eve.zip",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "http_last_modified": null,
+      "http_etag": null,
+      "bytes": 2549974,
+      "sha256": "c9723648926173e7c9627e0aff2517bcba3dc65d465bce27a0be9b334f4c81ba",
+      "format_reference": "https://www.retrosheet.org/eventfile.htm",
+      "provenance_note": "Retained supplied raw-event archive; original retrieval URL and time are unknown. The format reference is not an acquisition URL."
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2016eve.zip",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "http_last_modified": null,
+      "http_etag": null,
+      "bytes": 2558269,
+      "sha256": "702d32ad570544f3c8ac89654e94bc1530a485bcf0c17edfc50a81a5f4bdd544",
+      "format_reference": "https://www.retrosheet.org/eventfile.htm",
+      "provenance_note": "Retained supplied raw-event archive; original retrieval URL and time are unknown. The format reference is not an acquisition URL."
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2017eve.zip",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "http_last_modified": null,
+      "http_etag": null,
+      "bytes": 2552156,
+      "sha256": "6619e711840063354d77d2b39664c813dc8e7b040874d916670c749ad23c911c",
+      "format_reference": "https://www.retrosheet.org/eventfile.htm",
+      "provenance_note": "Retained supplied raw-event archive; original retrieval URL and time are unknown. The format reference is not an acquisition URL."
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2018eve.zip",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "http_last_modified": null,
+      "http_etag": null,
+      "bytes": 2566557,
+      "sha256": "ac5ae952b018618aaaadb2bf07dffdf5ba27266a58a441ec6fa5920be85cff08",
+      "format_reference": "https://www.retrosheet.org/eventfile.htm",
+      "provenance_note": "Retained supplied raw-event archive; original retrieval URL and time are unknown. The format reference is not an acquisition URL."
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2019eve.zip",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "http_last_modified": null,
+      "http_etag": null,
+      "bytes": 2588958,
+      "sha256": "90160a30231eee80700efa41782136e3ca2cde1bd881fc6c9ade0d9a0fe7b6e9",
+      "format_reference": "https://www.retrosheet.org/eventfile.htm",
+      "provenance_note": "Retained supplied raw-event archive; original retrieval URL and time are unknown. The format reference is not an acquisition URL."
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2020seve.zip",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "http_last_modified": null,
+      "http_etag": null,
+      "bytes": 13798680,
+      "sha256": "5686e1791d8dba0de45abe557f071be08b40f8226687a65f0c759c167ad5e300",
+      "format_reference": "https://www.retrosheet.org/eventfile.htm",
+      "provenance_note": "Retained supplied raw-event archive; original retrieval URL and time are unknown. The format reference is not an acquisition URL."
+    }
+  ]
+}

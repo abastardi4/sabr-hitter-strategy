@@ -1,0 +1,26 @@
+{
+  "units": "runs per resolved turn",
+  "values": {
+    "out": -0.24373706959849584,
+    "walk": 0.32350424578837367,
+    "strikeout": -0.26634900276608126,
+    "single": 0.4572647524139993,
+    "home_run": 1.3872568485976193,
+    "strikeout_safe": 0.3233356602179886,
+    "hit_by_pitch": 0.343747738505836,
+    "triple": 1.0492483363918623,
+    "reached_on_error": 0.46105728265042334,
+    "double": 0.7569283389923509,
+    "interference": 0.3660889952849828,
+    "intentional_walk": 0.19616188389136488,
+    "non_pa": -0.27050272679788484,
+    "fielders_choice": 0.002117811355853249,
+    "grounded_into_double_play": -0.7965074439440771,
+    "other_double_play": -0.874881808058699,
+    "sac_bunt": -0.11524205125408261,
+    "sac_fly": -0.011045620601044394,
+    "triple_play": -1.635020245618179
+  },
+  "population": "Frozen development complete non-walk-off halves; empirical base/out mixture",
+  "double_counted_in_wp": false
+}

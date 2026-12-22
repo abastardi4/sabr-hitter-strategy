@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+data/raw/
+data/processed/plays_raw_*.parquet
+data/processed/events_*.parquet
+data/processed/event_exceptions_*.parquet
+data/processed/source_collision_records_*.parquet
+work/
+results/.staging-*/
+*.tmp
+*.partial

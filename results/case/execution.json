@@ -1,0 +1,168 @@
+{
+  "comparison_reference_commit": "41a6e26618720277d8dfe0ca8a5a62608168be87",
+  "execution_source": "current_installed_package",
+  "steps": [
+    {
+      "script": "historical_halves",
+      "args": [],
+      "sha256": "e9db77bc7f8fd1e10e2336ceb6e1de7a514ceccfb09c943612729d4dd4d7242b"
+    },
+    {
+      "script": "case_prices",
+      "args": [],
+      "sha256": "cb4229e5f05f3f98808898b53712793739e7a52b8a8f0433fdd70cc6d701f090"
+    },
+    {
+      "script": "refit",
+      "args": [],
+      "sha256": "833c331878e963e4c286301abaa87b0f45dd971599d10acaec5c8a0dd358e27f"
+    },
+    {
+      "script": "late_check",
+      "args": [],
+      "sha256": "e82c34f795e14a70bd7b0db1866985a95f9b24fc03ff35f275bf9c04e8f8e389"
+    },
+    {
+      "script": "profiles",
+      "args": [],
+      "sha256": "238e823e4c5b9393906b93fc7e890ec167f35327691aeb0a16f69e70e98cb136"
+    },
+    {
+      "script": "validate_prices",
+      "args": [],
+      "sha256": "263fbb3c3104a9efe70dc05be9a69de6693d89d5fa38afd97cb4c32d3b08b6d5"
+    },
+    {
+      "script": "one_strike",
+      "args": [],
+      "sha256": "9ec28f407ff064f228e8be6ddbdad531183c24d90fdc4c3a442c0708164e6d8e"
+    },
+    {
+      "script": "one_strike",
+      "args": [
+        "--tight"
+      ],
+      "sha256": "9ec28f407ff064f228e8be6ddbdad531183c24d90fdc4c3a442c0708164e6d8e"
+    },
+    {
+      "script": "pitchless_check",
+      "args": [],
+      "sha256": "a47cd479f5c3b4b863fbc0d824b4cf124f50fb90c6ac0fa7b4921fa68f0bf6ca"
+    },
+    {
+      "script": "screens",
+      "args": [],
+      "sha256": "b29474c9d16f8b90f6f77aa29e666d3f43d20cb7156a39208c4c3170af4b010a"
+    },
+    {
+      "script": "explorer",
+      "args": [],
+      "sha256": "d0a27b83e64e439fa7ea07d7b0c4a43bd61d2ed1d9f9a5dafcbe062786a3c076"
+    },
+    {
+      "script": "diagnostics",
+      "args": [],
+      "sha256": "fb5d3e7c0a93899f25b14538e61dfc3db72dfc0cfc203c1a6ec0a73c3869f645"
+    },
+    {
+      "script": "pitch_probe",
+      "args": [],
+      "sha256": "8a7c22c5dc6854455a3791672fb8df34ab8ef480b7c22243c9b9db3710b26868"
+    },
+    {
+      "script": "challenger",
+      "args": [
+        "--classes",
+        "1"
+      ],
+      "sha256": "20c62d03239b4b92c8af130003cb847c01e95dd2a6e18bacdeb403a310ddf43e"
+    },
+    {
+      "script": "challenger",
+      "args": [
+        "--classes",
+        "3"
+      ],
+      "sha256": "20c62d03239b4b92c8af130003cb847c01e95dd2a6e18bacdeb403a310ddf43e"
+    },
+    {
+      "script": "challenger",
+      "args": [
+        "--classes",
+        "6"
+      ],
+      "sha256": "20c62d03239b4b92c8af130003cb847c01e95dd2a6e18bacdeb403a310ddf43e"
+    },
+    {
+      "script": "rolling_inputs",
+      "args": [],
+      "sha256": "b8844d451d76e77bec033b4c5de21ac1882af0fffa10818451faf1d5721ec46c"
+    },
+    {
+      "script": "rolling_scores",
+      "args": [],
+      "sha256": "c6d2c9a82ef0b2b2317b89a1cb7c5c0eb11f25f8e4d6ecf979c331355b32b169"
+    },
+    {
+      "script": "aggregate",
+      "args": [],
+      "sha256": "491aeb8de2b65429004b145b26d05f1e766a293d64e6ea6358405813bece2f5c"
+    },
+    {
+      "script": "pitch_validation",
+      "args": [],
+      "sha256": "45fee1727b725808013d741f45e06d5d9d8c79307a7b7186152c0792f99c64dd"
+    },
+    {
+      "script": "continuations",
+      "args": [],
+      "sha256": "9874d6386d6036937ebfd994bfad724a23cbbc9418ae2599fc4170b7d6100bd7"
+    },
+    {
+      "script": "contrasts",
+      "args": [],
+      "sha256": "6c08b49da04e0a6c34b0a0debdb8d4f2940e5c5460cfb91e2ccc305b0982b378"
+    },
+    {
+      "script": "summaries",
+      "args": [],
+      "sha256": "b61146a9e342b9868cd02a1a6550be3c047a73c73418fda84cbcf0b38386a01d"
+    },
+    {
+      "script": "figure",
+      "args": [],
+      "sha256": "97cd6419853f6e86a511100f4705fe18d56ed016c018f7af0e4e2989bc06bdba"
+    },
+    {
+      "script": "pitchless_check",
+      "args": [],
+      "sha256": "a47cd479f5c3b4b863fbc0d824b4cf124f50fb90c6ac0fa7b4921fa68f0bf6ca"
+    },
+    {
+      "script": "opportunity_test",
+      "args": [],
+      "sha256": "15909cf09f49e1ee098475330cd02553ce1273a6780f57670fdd0fcbf7e9fb2f"
+    },
+    {
+      "script": "integrity",
+      "args": [],
+      "sha256": "7bb75fcf2839ef266707d3027b7cdeebf1f689299d43203ca590a59b23ddfda0"
+    },
+    {
+      "script": "verify_saved",
+      "args": [],
+      "sha256": "355371a549f1617fc934574ed48ad5d984f00a2a326e91eaecfbfcae922d73c6"
+    }
+  ],
+  "validation": {
+    "historical_starts": 1547527,
+    "frontier_scenarios": 1440,
+    "hitter_cards": 27,
+    "observed_starts": 17204,
+    "absolute_value_supported": 16502,
+    "contrast_supported": 17204,
+    "historical_links": 382087,
+    "price_draws": 1000,
+    "policy_deployments": 0
+  }
+}
