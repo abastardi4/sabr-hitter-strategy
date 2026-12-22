@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-12-18T09:17:49.388502+00:00",
+  "immutable_crosswalk_commit": "836c6e8ad3904d175a6efa858eccc54a59bb8b53",
+  "mutable_source_policy": "Require catalogued SHA-256 for exact reconstruction; a newer source release requires a separately versioned build.",
+  "inputs": [
+    {
+      "path": "data/raw/chadwick/people-0.csv",
+      "bytes": 4271763,
+      "sha256": "e8836c40889a5ed598c38768ea89a3bee48cce1ce60f9b65f6e5c3faae8fce96",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-0.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.125944+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-1.csv",
+      "bytes": 4278019,
+      "sha256": "0980bde52cc8250de13b4494306f3bfc03f8c31c9c9ec932a51ee85b7f54232d",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-1.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.083267+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-2.csv",
+      "bytes": 4244330,
+      "sha256": "84f7ba43f41935159ae3cbc4ef6bf65e595aecd8f2e49ca081d570a00431c875",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-2.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.080274+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-3.csv",
+      "bytes": 4276476,
+      "sha256": "e784bd70ef7c89f5864d2dac1a847b8f2bffbaea792de2eb83f5a40884e437b6",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-3.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.127457+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-4.csv",
+      "bytes": 4267416,
+      "sha256": "654cc9346656cc5801a661d928f5e46247f75816ad91c4d627b49a3582002dfa",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-4.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.905643+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-5.csv",
+      "bytes": 4275627,
+      "sha256": "4ea551119893908d057b60cd30e1ac789bff32bb5ceef5dd9879797fa54db39b",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-5.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.978126+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-6.csv",
+      "bytes": 4248934,
+      "sha256": "5808e9cb345cb1f45ab830141feb69b801e06f6902ab5472cfcf9a7a97baeb0c",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-6.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.851856+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-7.csv",
+      "bytes": 4277585,
+      "sha256": "37fd5d0eae133369523597aadd65b28daab2b2497f833e3c90d345f55d1b12ea",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-7.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:11.905680+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-8.csv",
+      "bytes": 4235549,
+      "sha256": "229bfd7d130350beb7eaf56ef485f9c164e18bd325917836c86aa219b137a9a8",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-8.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:12.504130+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-9.csv",
+      "bytes": 4256676,
+      "sha256": "47d2e4b0e325af949a8db5c93b0d40101ee004800c938507b13519d000d63579",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-9.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:12.626123+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-a.csv",
+      "bytes": 4319000,
+      "sha256": "11273c3ccf690b01430ea94e48cd4c8a5ab496e16b1a5213506d6ecbbbece890",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-a.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:12.646490+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-b.csv",
+      "bytes": 4284972,
+      "sha256": "7d70e52787209621f5209e3da989e0d398d0467d4a68c4a84e42322334540821",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-b.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:12.795927+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-c.csv",
+      "bytes": 4266441,
+      "sha256": "180aed099ccfb23fa8a70da5698bc25470392b28f8c01113687e09d2e6877543",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-c.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:13.049669+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-d.csv",
+      "bytes": 4294578,
+      "sha256": "9ee6d5371b3e3228c584af599cf977ecfe77a252ac7d66dd9ef8d4a1824e3451",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-d.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:13.212372+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-e.csv",
+      "bytes": 4263921,
+      "sha256": "7dec37e6c5a9a9569f98204bfc41b41d19b19f704484fba193be5877b2798b7d",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-e.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:13.121209+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/chadwick/people-f.csv",
+      "bytes": 4334022,
+      "sha256": "e83fbf90393a94c66ac6969db70bb40fcb50b5fa423b20b87149e3953c860803",
+      "source_url": "https://raw.githubusercontent.com/chadwickbureau/register/836c6e8ad3904d175a6efa858eccc54a59bb8b53/data/people-f.csv",
+      "retrieved_at_utc": "2026-12-17T22:17:13.413446+00:00",
+      "http_last_modified": null
+    },
+    {
+      "path": "data/raw/retrosheet/2015_gamelogs.zip",
+      "bytes": 450067,
+      "sha256": "9fad3bb8e21f86100befdadb3718c2d566097fef47b72b91ca82164b7fef3bdd",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2015.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:28.378724+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:37 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2015_plays.zip",
+      "bytes": 7601007,
+      "sha256": "d66cba331b1ba4fcdca89ec23b605a78335c3a2ffa1268371cbfe485767bbf0b",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2015plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:40.822629+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:29 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2016_gamelogs.zip",
+      "bytes": 451055,
+      "sha256": "b351aec3dbed67b0fda80ad4c9c460b12ee5e1540882c76408874188a453f0e9",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2016.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:28.843558+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:37 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2016_plays.zip",
+      "bytes": 7644685,
+      "sha256": "5abd09547a4a308a31158583378413e549eb1cd7b11c44304b4a6ac629cc6bcc",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2016plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:35.059470+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:30 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2017_gamelogs.zip",
+      "bytes": 451026,
+      "sha256": "c1d0097e289e5fd7ad09ef927fe28f580b96d60f450bea8001ae44b7f79bce8e",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2017.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:35.514885+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:38 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2017_plays.zip",
+      "bytes": 7689185,
+      "sha256": "009979641545d8aacb804d7124c0e0da792b9e56d03c84e7d09314bd19037049",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2017plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:40.963213+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:31 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2018_gamelogs.zip",
+      "bytes": 462680,
+      "sha256": "c4fcee080f4918cee31083b8a4aae7b77d4fd5df33ced8b36303a683a27395cf",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2018.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:39.407423+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:38 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2018_plays.zip",
+      "bytes": 7685974,
+      "sha256": "240184bd02730ec5a1e5faf07a9e32556a7646aeac3f1fa750d303e30235a518",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2018plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:38.960898+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:33 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2019_gamelogs.zip",
+      "bytes": 465481,
+      "sha256": "31dac78ce2b444735d74c2ec3e163ac18785273d4f307539c584f523e171af1c",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2019.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:41.218153+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:38 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2019_plays.zip",
+      "bytes": 7720208,
+      "sha256": "03a06c2e561874f33e302722a3a394125f7ff07b068e6ed311db2d947e2aaa25",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2019plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:54.296166+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:34 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2020_gamelogs.zip",
+      "bytes": 175946,
+      "sha256": "a25c9dca3083bd04820a63ac0c3045b167d2a648c3f428fa2c4732e40f027817",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2020.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:42.826932+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:38 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2020_plays.zip",
+      "bytes": 2866609,
+      "sha256": "63e23bfd84fa71942a6651f34c99f3ba9ba93a640f301f04dc8a28dc90c54be7",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2020plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:46.901714+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:34 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2021_gamelogs.zip",
+      "bytes": 465241,
+      "sha256": "bdb747d501bff53e993c780ae4959933c69e9aea2292e109a4ed59177d44cf7a",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2021.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:47.487247+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:39 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2021_plays.zip",
+      "bytes": 7580449,
+      "sha256": "7c8ca4cf7b082688b2c0d2d9e6ca8e8d080ea38d5c31f5aa0508c593320181d2",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2021plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:50.936884+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:35 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2022_gamelogs.zip",
+      "bytes": 475414,
+      "sha256": "5367f3a5c570eeeb92809590828cefb50741167b5f9ac81117a131ab72b736be",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2022.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:51.497296+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:40 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2022_plays.zip",
+      "bytes": 7410103,
+      "sha256": "f4a020d13b25551b221981345faaba25a48e9ea9fa2cd1a058b7aef54e991ab8",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2022plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:53.945245+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:42 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2023_gamelogs.zip",
+      "bytes": 473448,
+      "sha256": "6570abf8ecd62a541a5d7327c4da3399e698f39b38403abdde7936752132e4f5",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2023.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:54.541244+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:41 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2023_plays.zip",
+      "bytes": 7552794,
+      "sha256": "c6483fca061d9d4a7c22e7cf133fd07c787cb25687db04d77382b3f462c5d143",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2023plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:14:55.239617+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:36 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2024_gamelogs.zip",
+      "bytes": 465919,
+      "sha256": "262c377f70023c695d96d4992c2fcafbe4d17583a2f7f4ae12861b050aa616fc",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2024.zip",
+      "retrieved_at_utc": "2026-12-17T22:10:08.855204+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:41 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2024_plays.zip",
+      "bytes": 7502097,
+      "sha256": "2f99c93773ec76751016600ebbed3200465afbada96fa71245c28f0658ec05c0",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2024plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:10:17.618555+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:38 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2025_gamelogs.zip",
+      "bytes": 466325,
+      "sha256": "ddc6dcf2aa66fa37a6b8913248971b3e954fb3063c42094569ee1aaacd83c405",
+      "source_url": "https://www.retrosheet.org/gamelogs/gl2025.zip",
+      "retrieved_at_utc": "2026-12-17T22:10:09.298182+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 19:17:41 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet/2025_plays.zip",
+      "bytes": 7552034,
+      "sha256": "9f70525d5f6ccf5f18d9fe3705299ed6a96a1d8ace27ac9c1b8cde995bf67b92",
+      "source_url": "https://www.retrosheet.org/downloads/plays/2025plays.zip",
+      "retrieved_at_utc": "2026-12-17T22:10:14.095820+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 18:23:39 GMT"
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2015eve.zip",
+      "bytes": 2549974,
+      "sha256": "c9723648926173e7c9627e0aff2517bcba3dc65d465bce27a0be9b334f4c81ba",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "http_last_modified": null,
+      "format_reference": "https://www.retrosheet.org/eventfile.htm",
+      "provenance_note": "Retained source release; original retrieval URL and time are unknown. The recorded hash identifies the exact input."
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2016eve.zip",
+      "bytes": 2558269,
+      "sha256": "702d32ad570544f3c8ac89654e94bc1530a485bcf0c17edfc50a81a5f4bdd544",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "http_last_modified": null,
+      "format_reference": "https://www.retrosheet.org/eventfile.htm",
+      "provenance_note": "Retained source release; original retrieval URL and time are unknown. The recorded hash identifies the exact input."
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2017eve.zip",
+      "bytes": 2552156,
+      "sha256": "6619e711840063354d77d2b39664c813dc8e7b040874d916670c749ad23c911c",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "http_last_modified": null,
+      "format_reference": "https://www.retrosheet.org/eventfile.htm",
+      "provenance_note": "Retained source release; original retrieval URL and time are unknown. The recorded hash identifies the exact input."
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2018eve.zip",
+      "bytes": 2566557,
+      "sha256": "ac5ae952b018618aaaadb2bf07dffdf5ba27266a58a441ec6fa5920be85cff08",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "http_last_modified": null,
+      "format_reference": "https://www.retrosheet.org/eventfile.htm",
+      "provenance_note": "Retained source release; original retrieval URL and time are unknown. The recorded hash identifies the exact input."
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2019eve.zip",
+      "bytes": 2588958,
+      "sha256": "90160a30231eee80700efa41782136e3ca2cde1bd881fc6c9ade0d9a0fe7b6e9",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "http_last_modified": null,
+      "format_reference": "https://www.retrosheet.org/eventfile.htm",
+      "provenance_note": "Retained source release; original retrieval URL and time are unknown. The recorded hash identifies the exact input."
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2020seve.zip",
+      "bytes": 13798680,
+      "sha256": "5686e1791d8dba0de45abe557f071be08b40f8226687a65f0c759c167ad5e300",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "http_last_modified": null,
+      "format_reference": "https://www.retrosheet.org/eventfile.htm",
+      "provenance_note": "Retained source release; original retrieval URL and time are unknown. The recorded hash identifies the exact input."
+    },
+    {
+      "path": "data/processed/mechanics_league.parquet",
+      "sha256": "914d1aa1c1ea563beedb528100ac02462932327f77bf972d0480bb3ba3de836b",
+      "bytes": 42885040,
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "source": "Preserved full Statcast archive derivative; original query/date unknown",
+      "producer": "mechanics.data.prepare_mechanics",
+      "consumer": "mechanics.estimate"
+    },
+    {
+      "path": "data/processed/mechanics_league.json",
+      "sha256": "d020cc72f0aa5245e8cbfa7828d2cbcc2b661bcebe2e1efc21bddb25fa1022b1",
+      "bytes": 1916,
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "source": "Preserved full Statcast archive derivative; original query/date unknown",
+      "producer": "mechanics.data.prepare_mechanics",
+      "consumer": "mechanics.estimate"
+    }
+  ]
+}

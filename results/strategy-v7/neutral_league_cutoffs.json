@@ -1,0 +1,7 @@
+{
+  "historical_ordinary_k_per_hr_cutoff": 5.47236432493804,
+  "uniform_ordinary_k_per_hr_cutoff": 3.7687934865887183,
+  "historical_open_windows": 442,
+  "uniform_open_windows": 320,
+  "total_full_era_windows": 720
+}

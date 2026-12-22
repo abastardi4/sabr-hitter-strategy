@@ -1,0 +1,24 @@
+{
+  "cohort_hitters": 27,
+  "cohort_turn_starts": 33235,
+  "evaluation_turn_starts": 17204,
+  "evaluation_eligible_turn_starts": 17204,
+  "evaluation_games": 1955,
+  "evaluation_completed_pas": 17160,
+  "supported_switches": 0,
+  "selected_gain_wp": 0.0,
+  "policy_interpretation": "Natural hitting remains the operational default because intended action and its joint outcome response are not identified in these observations.",
+  "standardized_query_count": 378,
+  "scored_queries": 378,
+  "conditional_action_rows": 1890,
+  "conditional_scenario_net_gain_range": [
+    -0.0031517694371415717,
+    0.0045343507760160495
+  ],
+  "conditional_strict_one_run_tradeoffs": 93,
+  "explicit_execution_cost_wp": 0.0,
+  "practical_threshold_wp": 0.003,
+  "continuation_excluded_walkoff_halves": 1932.0,
+  "continuation_complete_halves": 403389.0,
+  "terminal_play_horizon": "Observed separately; not imputed from turn totals or used as the one-run target."
+}

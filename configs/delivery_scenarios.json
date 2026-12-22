@@ -1,0 +1,43 @@
+{
+  "schema_version": "3.0",
+  "default_view": "sensitivity_region",
+  "probabilities_estimated": false,
+  "source": "user_specified_sensitivity",
+  "mixtures": [
+    {
+      "assumption_set_id": "delivered_100",
+      "delivered": 1.0,
+      "null": 0.0,
+      "adverse": 0.0
+    },
+    {
+      "assumption_set_id": "delivered_75_null_25",
+      "delivered": 0.75,
+      "null": 0.25,
+      "adverse": 0.0
+    },
+    {
+      "assumption_set_id": "delivered_50_null_50",
+      "delivered": 0.5,
+      "null": 0.5,
+      "adverse": 0.0
+    },
+    {
+      "assumption_set_id": "delivered_75_adverse_10",
+      "delivered": 0.75,
+      "null": 0.15,
+      "adverse": 0.1
+    },
+    {
+      "assumption_set_id": "null_100",
+      "delivered": 0.0,
+      "null": 1.0,
+      "adverse": 0.0
+    }
+  ],
+  "cost_sensitivity_wp": [
+    0.0,
+    0.0005,
+    0.001
+  ]
+}

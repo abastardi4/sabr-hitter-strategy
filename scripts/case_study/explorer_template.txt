@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SABR • The price of contact</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6ef;color:#162e38;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1060px;margin:auto;padding:34px 32px}header{border-top:5px solid #152f38;padding-top:16px}.eyebrow,.meta,th,label{font:700 11px/1.4 system-ui;letter-spacing:.1em;text-transform:uppercase}.eyebrow{color:#006b63;display:flex;justify-content:space-between;gap:16px}
+h1,h2,h3{font-family:Georgia,serif;font-weight:normal;margin:0;letter-spacing:-.03em;line-height:1.08}h1{font-size:clamp(37px,5.8vw,65px);margin:17px 0}h2{font-size:32px}h3{font-size:24px}p{max-width:79ch;margin:8px 0 18px}p.intro{font-size:18px;color:#425962}
+form{display:grid;grid-template-columns:1.25fr .67fr 1.75fr 1.15fr;gap:15px;margin:24px 0}label{color:#41575d}select{display:block;width:100%;margin-top:6px;padding:9px 5px;background:#fff;color:#162e38;border:1px solid #b5c4bd;border-radius:4px;font:600 15px system-ui}
+section{margin:14px 0 28px;border-top:1px solid #c7d1cc;padding-top:20px}
+.figure{background:white;border:1px solid #d3d9d5;padding:24px 26px;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:1.35fr 1.5fr .6fr 1fr;align-items:center;gap:18px;padding:14px 0;font-size:15px;border-bottom:1px solid #e1e6e2}
+.track{height:12px;background:#f2f2ed;border-radius:2px;overflow:hidden}.bar{background:#036b66;height:100%;border-radius:2px}.num,.range,output,.metric{font-variant-numeric:tabular-nums}.num{font-weight:720;text-align:right;font-size:19px}.range{color:#006b62;font-weight:650;text-align:right}.off{color:#a24329}
+.micro,.note,footer{color:#53666b;font-size:13px}.micro{margin:2px 0 0}.meta{font-size:10px;padding-bottom:9px;color:#435a63}.hud{background:#14353e;color:#fff;padding:22px 25px}.hud p{margin-bottom:10px;color:#d1e4e3}
+.controls{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.controls select{max-width:260px}.controls input{accent-color:#68ddd0;flex:auto;min-width:130px}.controls output{color:#9bedde;font-size:22px;font-weight:bold}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 6px}.metric{font:normal 30px Georgia;display:block}.cap{font-size:13px;color:#d1e4e3}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+th,td{padding:10px 8px;text-align:right;border-bottom:1px solid #d5ded7}td:first-child,th:first-child{text-align:left}
+summary{cursor:pointer;font-weight:650;color:#006b62;margin:16px 0}.scroll{overflow:auto}footer{padding:16px 0;border-top:2px solid #15323b}a{color:inherit}
+@media(max-width:720px){main{padding:18px 13px}.eyebrow{font-size:9px}.figure,.hud{padding:14px}form{grid-template-columns:1fr 1fr;gap:12px}select{font-size:13px}.grid{grid-template-columns:1.25fr .55fr .9fr;gap:5px;font-size:13px}.grid>:nth-child(2){display:none}.meta{font-size:9px}.num{font-size:16px}.metric{font-size:21px}.controls{gap:10px}.controls select{max-width:100%}.cap{font-size:12px}h2{font-size:26px}td{white-space:nowrap}.range{font-size:12px}}
+</style></head>
+<body><main><header><div class="eyebrow"><span>Diamond Dollars &nbsp; / &nbsp; Hitter strategy</span><span>2015–25 &nbsp; • &nbsp; Research</span></div>
+<h1>What is a homer worth here?</h1>
+<p class="intro">How many strikeouts must become fair balls to justify losing one home run? Change the runners, outs or quality of the new contact. Watch how the answer changes with the score.</p></header>
+<form>
+<label>Runners<select id="base"><option value="0">Empty</option><option value="1">First</option><option value="2">Second</option><option value="3">First and second</option><option value="4" selected>Third only</option><option value="5">First and third</option><option value="6">Second and third</option><option value="7">Loaded</option></select></label>
+<label>Outs<select id="outs"><option>0</option><option selected>1</option><option>2</option></select></label>
+<label>New fair contact<select id="kind"><option value="ordinary">Usual non-HR mix</option><option value="ground_for_both">All ground balls</option><option value="fly_for_both">All non-HR flies</option><option value="ground_for_K_fly_for_HR">K → ground, HR → fly</option><option value="line_for_K_fly_for_HR">K → liner, HR → fly</option><option value="popup_for_K_fly_for_HR">K → popup, HR → fly</option></select></label>
+<label>Price data<select id="era"><option value="full">2015–24</option><option value="recent">2021–24</option></select></label>
+</form>
+<div class="figure"><h2>Strikeouts saved per homer lost</h2>
+<p class="note">Shorter bars mean a lower hurdle for winning. The last column gives the range where win probability and the chance of exactly one run rise while individual offense falls. Endpoints are excluded.</p>
+<div class="grid meta"><div>Batting situation</div><div>Win hurdle</div><div style="text-align:right">Ratio</div><div style="text-align:right">Sacrifice range</div></div>
+<div id="chart" aria-live="polite"></div>
+<p class="micro" id="ci"></p></div>
+<div class="hud"><h3>Try a hypothetical trade</h3>
+<p>Assume one fewer homer per 1,000 starts. Use the slider to set the number of strikeouts saved per homer lost. Both changes go to your chosen contact types. All other probabilities stay fixed.</p>
+<div class="controls"><select id="s" aria-label="Batting situation"></select><input id="r" aria-label="Strikeouts saved per homer" type="range" min="0" max="15" step="0.1" value="1"><output id="n"></output></div>
+<div id="metrics" class="metrics" aria-live="polite"></div>
+<p class="micro">Changes are per start. Probability differences use percentage points. This arithmetic assumes enough strikeouts and homers are available to transfer. No hitter is assumed to achieve the slider setting.</p></div>
+<section><h2>Can a hitter deliver it?</h2>
+<p>For a separate one-strike experiment, we matched one- and two-strike swings. Each hitter faced four checks in a hypothetical tied last home half with only third occupied and one out. We used both seasons and two ways to value contact.</p>
+<p><strong>Two of 27 players passed all four checks. None repeated under tighter matching.</strong> Two repeats also equal the chance expectation for lists of six and nine drawn independently from 27. The comparison cannot show what a coach's instruction would do.</p>
+<details><summary>Inspect all 27 hitters in that fixed state</summary><div class="scroll">
+<table><thead><tr><th>Player</th><th>Base passes<br>out of 4</th><th>Tight passes<br>out of 4</th><th>2025 WP<br>change, pp</th><th>90% range<br>pp</th><th>Actual 2025<br>starts here</th></tr></thead><tbody id="hit"></tbody></table></div>
+<p class="note">WP changes use the ordinary contact mix per matched one-strike swing. Intervals use 1,000 game-weight draws with matches and historical prices fixed. Counts of real starts refer to the exact state before the turn. The two denominators differ.</p></details></section>
+<section><h2>Where the numbers come from</h2>
+<p>We replayed 1,547,527 starts in complete, nonfinal half-innings from 2015–24. We applied the score required to win, using a shared continuation after ties. Individual offense uses the same historical distribution of outs and runners for every event.</p>
+<p>In 2025, 165 league starts had a tied last home half, one out and third occupied. The replay predicted a 66.3% scoring chance. Teams scored in 57.6%. Treat these prices as conditional estimates. Pitch selection, fielding, runner speed, and the identity of the next hitter can all change the answer.</p>
+<p class="note">A home team down by two needs three runs to win immediately. A tie after the half leads to extras. A visitor must defend the lead. A home run can add several official runs on a walk-off. The replay approximates other winning plays by stopping at the winning run.</p></section>
+<footer>Source data from <a href="https://github.com/abastardi4/sabr-hitter-strategy/tree/41a6e26618720277d8dfe0ca8a5a62608168be87">abastardi4/sabr-hitter-strategy</a> and MLB Baseball Savant. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at <a href="https://www.retrosheet.org/">www.retrosheet.org</a>.</footer>
+</main><script>
+const P=DATA_JSON, A=HITTERS_JSON;
+const states={home_down_0:'Home last · tied',home_down_1:'Home last · down 1',home_down_2:'Home last · down 2',away_tied_top_9:'Top 9th · tied',away_tied_top_3:'Top 3rd · tied'};
+const el=id=>document.getElementById(id), fmt=x=>x.toFixed(2), pp=x=>(x>0?'+':'')+x.toFixed(3), sign=x=>(x>0?'+':'')+x.toFixed(2);
+Object.entries(states).forEach(([key,label])=>el('s').add(new Option(label,key)));
+function draw(){
+const rows=P.filter(v=>v.bases==el('base').value&&v.outs==el('outs').value&&v.replacement===el('kind').value&&v.era===el('era').value);
+const max=Math.max(1,...rows.map(v=>v.win_break_even||0));
+el('chart').innerHTML=rows.map(v=>'<div class="grid"><div>'+states[v.state]+'</div><div class="track"><div class="bar" style="width:'+100*(v.win_break_even||0)/max+'%"></div></div><div class="num">'+(v.win_break_even===null?'—':fmt(v.win_break_even))+'</div><div class="range '+(v.open_window?'':'off')+'">'+(v.open_window?fmt(v.joint_lower)+' to '+fmt(v.joint_upper):'None')+'</div></div>').join('');
+const v=rows.find(d=>d.state===el('s').value),r=Number(el('r').value);
+el('ci').textContent=(v.win_break_even_p5!==null?'For '+states[v.state]+', the middle 90% of game resamples put the win hurdle between '+fmt(v.win_break_even_p5)+' and '+fmt(v.win_break_even_p95)+'. Prices hold the later win curve fixed.':'This is a contact or era sensitivity. The full ordinary mix includes resampling ranges.')+' A dash means saving a strikeout has no positive win slope here.';
+el('n').textContent=r.toFixed(1)+' K';
+const a=r*v.wp_per_k+v.wp_per_hr_lost,b=r*v.one_per_k+v.one_per_hr_lost,c=r*v.neutral_per_k+v.neutral_per_hr_lost;
+el('metrics').innerHTML=[[pp(a/10)+' pp','Win chance'],[pp(b/10)+' pp','Exactly one run'],[(c>0?'+':'')+(c/1000).toFixed(5),'Individual runs']].map(pair=>'<div><span class="metric">'+pair[0]+'</span><span class="cap">'+pair[1]+'</span></div>').join('');
+}
+document.querySelectorAll('select,input').forEach(e=>e.addEventListener('input',draw));draw();
+el('hit').innerHTML=A.map(v=>'<tr><td>'+v.hitter+'</td><td>'+v.base_pass+'</td><td>'+v.tight_pass+'</td><td>'+sign(100*v.win_2025)+'</td><td>'+sign(100*v.win_p05_2025)+' to '+sign(100*v.win_p95_2025)+'</td><td>'+v.tied_last_third_alone+'</td></tr>').join('');
+</script></body></html>

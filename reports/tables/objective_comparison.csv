@@ -1,0 +1,6 @@
+mixture,starts,wp_fixed,strict_fixed,wp_grid,strict_among_wp_winners,strict_grid,strict_ordinary,strict_repeated
+delivered_100,17204,30,23,1166,2,157,83,38
+delivered_75_null_25,17204,3,3,633,1,97,57,20
+delivered_50_null_50,17204,0,0,254,1,56,26,11
+delivered_75_adverse_10,17204,2,2,606,1,97,64,20
+null_100,17204,0,0,0,0,0,0,0

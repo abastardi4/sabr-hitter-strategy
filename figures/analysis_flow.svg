@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="705.6pt" height="213.408pt" viewBox="0 0 705.6 213.408" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>sabr-hitter-strategy</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 213.408
+L 705.6 213.408
+L 705.6 0
+L 0 0
+z
+" style="fill: #fbfcfe"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 24.138 165.84
+L 169.776 165.84
+Q 176.472 165.84 176.472 158.74368
+L 176.472 60.57792
+Q 176.472 53.4816 169.776 53.4816
+L 24.138 53.4816
+Q 17.442 53.4816 17.442 60.57792
+L 17.442 158.74368
+Q 17.442 165.84 24.138 165.84
+z
+" clip-path="url(#pcd9e06e03e)" style="fill: #ffffff; stroke: #e3e9f0; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 194.328 165.84
+L 339.966 165.84
+Q 346.662 165.84 346.662 158.74368
+L 346.662 60.57792
+Q 346.662 53.4816 339.966 53.4816
+L 194.328 53.4816
+Q 187.632 53.4816 187.632 60.57792
+L 187.632 158.74368
+Q 187.632 165.84 194.328 165.84
+z
+" clip-path="url(#pcd9e06e03e)" style="fill: #ffffff; stroke: #e3e9f0; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 364.518 165.84
+L 510.156 165.84
+Q 516.852 165.84 516.852 158.74368
+L 516.852 60.57792
+Q 516.852 53.4816 510.156 53.4816
+L 364.518 53.4816
+Q 357.822 53.4816 357.822 60.57792
+L 357.822 158.74368
+Q 357.822 165.84 364.518 165.84
+z
+" clip-path="url(#pcd9e06e03e)" style="fill: #ffffff; stroke: #e3e9f0; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 534.708 165.84
+L 680.346 165.84
+Q 687.042 165.84 687.042 158.74368
+L 687.042 60.57792
+Q 687.042 53.4816 680.346 53.4816
+L 534.708 53.4816
+Q 528.012 53.4816 528.012 60.57792
+L 528.012 158.74368
+Q 528.012 165.84 534.708 165.84
+z
+" clip-path="url(#pcd9e06e03e)" style="fill: #ffffff; stroke: #e3e9f0; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087e83" x="31.95" y="75.95328" transform="rotate(-0 31.95 75.95328)">01</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263d" x="31.95" y="101.97312" transform="rotate(-0 31.95 101.97312)">Verified history</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #52657a" transform="translate(31.95 126.653064)">Ordered plays · turn starts</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #52657a" transform="translate(31.95 138.754673)">Rules · score reconciliation</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 178.472817 109.6608
+Q 181.771757 109.6608 183.952663 109.6608
+" style="fill: none; stroke: #52657a; stroke-linecap: round"/>
+    <path d="M 179.952663 107.6608
+L 183.952663 109.6608
+L 179.952663 111.6608
+" style="fill: none; stroke: #52657a; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087e83" x="202.14" y="75.95328" transform="rotate(-0 202.14 75.95328)">02</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263d" x="202.14" y="101.97312" transform="rotate(-0 202.14 101.97312)">Legal joint branches</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #52657a" transform="translate(202.14 126.653064)">Hitter outcome + movement</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #52657a" transform="translate(202.14 138.754673)">Runs · outs · runners retained</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 348.662817 109.6608
+Q 351.961757 109.6608 354.142663 109.6608
+" style="fill: none; stroke: #52657a; stroke-linecap: round"/>
+    <path d="M 350.142663 107.6608
+L 354.142663 109.6608
+L 350.142663 111.6608
+" style="fill: none; stroke: #52657a; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087e83" x="372.33" y="75.95328" transform="rotate(-0 372.33 75.95328)">03</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263d" x="372.33" y="101.97312" transform="rotate(-0 372.33 101.97312)">Complete valuation</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #52657a" transform="translate(372.33 126.653064)">Batting-team win probability</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #52657a" transform="translate(372.33 138.754673)">Turn + remaining-half runs</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 518.852817 109.6608
+Q 522.151757 109.6608 524.332663 109.6608
+" style="fill: none; stroke: #52657a; stroke-linecap: round"/>
+    <path d="M 520.332663 107.6608
+L 524.332663 109.6608
+L 520.332663 111.6608
+" style="fill: none; stroke: #52657a; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087e83" x="542.52" y="75.95328" transform="rotate(-0 542.52 75.95328)">04</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263d" x="542.52" y="101.97312" transform="rotate(-0 542.52 101.97312)">Evidence gate</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #52657a" transform="translate(542.52 126.653064)">Break-even response + support</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #52657a" transform="translate(542.52 138.754673)">Frozen plan · natural default</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52657a" x="20.79" y="31.00992" transform="rotate(-0 20.79 31.00992)">FROM A BATTING TURN TO A REVIEWABLE DECISION</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcd9e06e03e">
+   <rect x="18" y="18" width="669.6" height="177.408"/>
+  </clipPath>
+ </defs>
+</svg>

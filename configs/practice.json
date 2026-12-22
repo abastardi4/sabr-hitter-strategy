@@ -1,0 +1,23 @@
+{
+  "schema_version": "3.0",
+  "instruction": "shorten_flatten_plane",
+  "selection_basis": "2024 full-year and half-window descriptive support; no observed intervention outcomes used",
+  "players": 6,
+  "sessions_per_player_grid": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "pitches_per_session": 40,
+  "baseline_rate": 0.3,
+  "effect_grid": [
+    0.02,
+    0.04
+  ],
+  "adherence": 0.75,
+  "session_sd": 0.05,
+  "replicates": 200,
+  "seed": 20261221,
+  "interpretation": "Illustrative design assumptions, not measured coaching effects or a chosen final trial size."
+}

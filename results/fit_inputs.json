@@ -1,0 +1,19 @@
+{
+  "started_from_hashes": {
+    "config.json": "4bbaada4aac441fd0f3389454738d1fd47eab5a0abcf296c1f74de05a05eab77",
+    "src/sabr_strategy/models.py": "52ea648497b44dbf5fe32e07cf5f6e70211ba7e448042db9b500d6b13f8dcc35",
+    "src/sabr_strategy/engine.py": "89b7198938fdb5cc63a10dc35cf6e50c93189d94082cc761044ee50cb260c9a9",
+    "data/processed/turns_2022.parquet": "1e5b22c790795819c1f7ed3a8700cbbb7da3f66f08f8ce6c0fd8414762400fda",
+    "data/processed/turns_2015.parquet": "3f6af9a65002f97ebae3e4397e421162634417817961344a467dd5dfecbf652b",
+    "data/processed/turns_2023.parquet": "763d46d009af291a8f354e5c0dbf01ba7bf51199420d31c5c62334e6cc5ad1b0",
+    "data/processed/turns_2017.parquet": "64e81e1195f883a57ec39ffacbe77191fec53ee496cad8b8695da4b8c3047582",
+    "data/processed/turns_2021.parquet": "086712bafef3b11fab893c6e5ad4b855662ec861cd5390acc4f17a4874cbbbd4",
+    "data/processed/turns_2020.parquet": "1d476ddce23a67c9874920a94a26f307ab4b171988aafaf055e076c7dd263bee",
+    "data/processed/turns_2016.parquet": "0e6a4dcd60ae8e0b4a79993a48ffea48c80cbc4324cca46f606a59fecd8ecf84",
+    "data/processed/turns_2025.parquet": "ecc90ef651dff704bc96cc747e0d1845afcab74efe1fb8096ca451c96afb8de9",
+    "data/processed/turns_2024.parquet": "f7ab2c398f21725b9c29a1a71c114b9a50957b2a60a9272978e0a0f7e31ccf66",
+    "data/processed/turns_2019.parquet": "7b1b03832ed402917f930b92d74aace72000cea66aeb583691cb2c04f770a929",
+    "data/processed/turns_2018.parquet": "651bed602fad7b98fa5f777b6363d08203b346a8bb5c5515d05558b8f46f27e0"
+  },
+  "source_and_inputs_unchanged_during_fit": true
+}

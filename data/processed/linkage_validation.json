@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "identity_method": "Pinned RetroID/MLBAM crosswalk; normalized clubs/date/reference final scores; ordered batter/inning/half and outcome identity verification.",
+  "eligibility_source": "Verified official turn-start population, independent of terminal pitch matching.",
+  "game_status_counts": {
+    "matched": 4859
+  },
+  "pitch_turn_status_counts": {
+    "matched": 33229,
+    "matched_replacement_batter_segment": 1,
+    "matched_initial_batter_segment": 1
+  },
+  "first_pitch_vs_turn_start_mismatches": 21,
+  "cohort_turn_starts": 33235,
+  "eligible_cohort_turn_starts": 33235,
+  "eligible_starts_without_matched_pitch": 5,
+  "cohort_hitters": 27,
+  "all_starts_retained_when_unlinked": true
+}

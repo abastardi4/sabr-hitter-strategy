@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.retrosheet.org/gamelogs/gl2023.zip",
+  "retrieved_at_utc": "2026-12-17T22:14:54.541244+00:00",
+  "http_last_modified": "Fri, 11 Dec 2026 19:17:41 GMT",
+  "http_etag": "\"73968-662608bbdec55\"",
+  "bytes": 473448,
+  "sha256": "6570abf8ecd62a541a5d7327c4da3399e698f39b38403abdde7936752132e4f5",
+  "members": [
+    {
+      "name": "gl2023.txt",
+      "bytes": 2649814
+    }
+  ],
+  "attempt": 1
+}

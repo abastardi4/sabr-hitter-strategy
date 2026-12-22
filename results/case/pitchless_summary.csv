@@ -1,0 +1,4 @@
+year,subset,starts,linked,intentional_walks,flagged,prior_pitches,prior_pitches_with_type_and_speed,admin_only,unresolved,unflagged_admin,multi_play_conflicts,strict_v_only,strict_v_tracked,strict_v_admin_missed
+2024,all,16031,16026,73,63,6,13,57,0,0,6,49,0,8
+2025,all,17204,17204,81,70,3,7,67,0,0,3,59,0,8
+2025,in_thirty,30,30,8,7,0,0,7,0,0,0,5,0,2

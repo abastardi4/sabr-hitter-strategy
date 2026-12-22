@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "prepared_at_utc": "2026-12-18T04:53:26.357594+00:00",
+  "metadata_sources": [
+    {
+      "path": "data/raw/retrosheet_rules/2015eve.zip",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "provenance_note": "Retained supplied event-format archive; original retrieval URL and date are not recorded. Filename does not establish a download endpoint. Bytes preserved unchanged.",
+      "sha256": "c9723648926173e7c9627e0aff2517bcba3dc65d465bce27a0be9b334f4c81ba",
+      "bytes": 2549974,
+      "games": 2429,
+      "format_reference": "https://www.retrosheet.org/eventfile.htm"
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2016eve.zip",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "provenance_note": "Retained supplied event-format archive; original retrieval URL and date are not recorded. Filename does not establish a download endpoint. Bytes preserved unchanged.",
+      "sha256": "702d32ad570544f3c8ac89654e94bc1530a485bcf0c17edfc50a81a5f4bdd544",
+      "bytes": 2558269,
+      "games": 2428,
+      "format_reference": "https://www.retrosheet.org/eventfile.htm"
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2017eve.zip",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "provenance_note": "Retained supplied event-format archive; original retrieval URL and date are not recorded. Filename does not establish a download endpoint. Bytes preserved unchanged.",
+      "sha256": "6619e711840063354d77d2b39664c813dc8e7b040874d916670c749ad23c911c",
+      "bytes": 2552156,
+      "games": 2430,
+      "format_reference": "https://www.retrosheet.org/eventfile.htm"
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2018eve.zip",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "provenance_note": "Retained supplied event-format archive; original retrieval URL and date are not recorded. Filename does not establish a download endpoint. Bytes preserved unchanged.",
+      "sha256": "ac5ae952b018618aaaadb2bf07dffdf5ba27266a58a441ec6fa5920be85cff08",
+      "bytes": 2566557,
+      "games": 2431,
+      "format_reference": "https://www.retrosheet.org/eventfile.htm"
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2019eve.zip",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "provenance_note": "Retained supplied event-format archive; original retrieval URL and date are not recorded. Filename does not establish a download endpoint. Bytes preserved unchanged.",
+      "sha256": "90160a30231eee80700efa41782136e3ca2cde1bd881fc6c9ade0d9a0fe7b6e9",
+      "bytes": 2588958,
+      "games": 2429,
+      "format_reference": "https://www.retrosheet.org/eventfile.htm"
+    },
+    {
+      "path": "data/raw/retrosheet_rules/2020seve.zip",
+      "source_url": null,
+      "retrieved_at_utc": null,
+      "provenance_note": "Retained supplied event-format archive; original retrieval URL and date are not recorded. Filename does not establish a download endpoint. Bytes preserved unchanged.",
+      "sha256": "5686e1791d8dba0de45abe557f071be08b40f8226687a65f0c759c167ad5e300",
+      "bytes": 13798680,
+      "games": 13046,
+      "format_reference": "https://www.retrosheet.org/eventfile.htm"
+    }
+  ],
+  "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "n_games": 25643,
+  "regular_games": 25191,
+  "accepted_games": 25188,
+  "quarantined_regular_games": 3,
+  "exclusion_reason_game_counts": {
+    "outside_primary_game_type": 452,
+    "runner_identity_continuity": 156,
+    "tied_game": 1,
+    "final_outs_mismatch": 1,
+    "raw_duplicate_play_key": 1
+  },
+  "source_definitions": {
+    "parsed_plays": "https://www.retrosheet.org/downloads/plays.html",
+    "gamelogs": "https://www.retrosheet.org/gamelogs/glfields.txt",
+    "metadata": "https://www.retrosheet.org/eventfile.htm"
+  }
+}

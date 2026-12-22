@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.retrosheet.org/gamelogs/gl2018.zip",
+  "retrieved_at_utc": "2026-12-17T22:14:39.407423+00:00",
+  "http_last_modified": "Fri, 11 Dec 2026 19:17:38 GMT",
+  "http_etag": "\"70f58-662608b9161f8\"",
+  "bytes": 462680,
+  "sha256": "c4fcee080f4918cee31083b8a4aae7b77d4fd5df33ced8b36303a683a27395cf",
+  "members": [
+    {
+      "name": "gl2018.txt",
+      "bytes": 2652041
+    }
+  ],
+  "attempt": 1
+}

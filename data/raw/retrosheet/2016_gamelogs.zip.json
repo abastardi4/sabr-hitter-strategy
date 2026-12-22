@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.retrosheet.org/gamelogs/gl2016.zip",
+  "retrieved_at_utc": "2026-12-17T22:14:28.843558+00:00",
+  "http_last_modified": "Fri, 11 Dec 2026 19:17:37 GMT",
+  "http_etag": "\"6e1ef-662608b847d2b\"",
+  "bytes": 451055,
+  "sha256": "b351aec3dbed67b0fda80ad4c9c460b12ee5e1540882c76408874188a453f0e9",
+  "members": [
+    {
+      "name": "gl2016.txt",
+      "bytes": 2648533
+    }
+  ],
+  "attempt": 1
+}

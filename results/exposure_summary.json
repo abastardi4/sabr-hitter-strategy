@@ -1,0 +1,9 @@
+{
+  "eligible_starts": 17204,
+  "supported_conditional_value_starts": 16502,
+  "unsupported_conditional_value_starts": 702,
+  "supported_contrast_starts": 17204,
+  "infeasible_alternatives": 0,
+  "unsupported_reasons": {},
+  "interpretation": "Fixed single-turn model-based contrasts at factual 2025 states. Unsupported absolute values remain null; exact shared-law contrasts are separately flagged. Means use explicitly supported-start denominators. These sums are not realized or simulated season wins. Operational incremental gain is exactly zero for every eligible start. Common-mix bootstrap intervals apply to the separately prespecified 14-query schedule, not these own-mix point values."
+}

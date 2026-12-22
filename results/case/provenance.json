@@ -1,0 +1,75 @@
+{
+  "baseline_commit": "41a6e26618720277d8dfe0ca8a5a62608168be87",
+  "historical_price_fit": "2015\u20132024",
+  "later_checks": "2025",
+  "audit_date": "2026-12-18",
+  "provenance": "Supplied independent study, reproduced against preserved processed histories and pinned reference source.",
+  "supplied_script_sha256": {
+    "aggregate.py": "f420eb89c3b5012d060c879688f26f85f4134f0593fc682ff607606c8c9ce089",
+    "one_strike.py": "c9ad31162a6eca6b7bfa8c92b8281361d55ad08d413217c72b3ff300614a61df",
+    "contrasts.py": "f205a22214c5ee08d30c47cbb1b0c16944b20169fbfccf2e6a37647b9e366035",
+    "historical_halves.py": "8cfee5b92c6cf49ee8e5a12a2ae741938ddd99d37af4f6872df46a05a719f261",
+    "validate_prices.py": "599daa8c02d5ef8aec8a53fd2533ef3043d3c4519844ff376b5b1e95a81e139a",
+    "continuations.py": "46cccd66852fe490c10ec96ee79d7f1511a107a7021b2747df2d554f2681306e",
+    "diagnostics.py": "9cccbfbf5b455aff16873cc6f2de8d64ba0b403f3b6a8af2d7d8c32934e2ba90",
+    "late_check.py": "f41dcb1772f2482dee96792f30252995641dd3bfa03a896f8d69e06ade5a22c9",
+    "verify_saved.py": "e98fe9eb268889d17d19153b4cf6e34179c6d534aa411851cb75ab184f11e2f6",
+    "figure.py": "8435c3b2ccf9065a1f455612146cded9d5c50d383e3ff681fae2a1c30752b95c",
+    "pitch_probe.py": "7b7da7a12bc28d584f9bb23bece3d47646f73ec53bf9926e092df5a9d9aa9325",
+    "explorer.py": "df6d8d3ead0f1dd56f67766592d6d6594ada07270e3b9ec6c39b3cc8b52c756b",
+    "rolling_scores.py": "86e3c9bf2b0b8f089c77535cd176eab9731e873947c47b46dc13ce36cef71de1",
+    "pitchless_check.py": "80ebbf18367631646bafc0874e8a47013415bdee7969d8a9f394c7a85dde9d38",
+    "refit.py": "14ca20d3c1352ac23d89f33312292bec76881d89880f2e9a76cdb3df2f079dd0",
+    "pitch_validation.py": "acdb791366bd6e5033f342ab403bcadaf67146bddb7b95e644ed17c6e22aa67a",
+    "screens.py": "e1d6b51a71ee3bed725fdd52964de3e17dff8fa0aa62a3b1ba41bdc738257dc2",
+    "challenger.py": "ad14456eb34e58834d391f2662b54bdab5636faf8ab1bc3b834d12abdb332521",
+    "opportunity_test.py": "212698fbe593a07ed2eecc86586211425d68bccbd06b4204e0f107f528851004",
+    "rolling_inputs.py": "82832b355d8e3b0eda9bad19bf3f5acf03820332a939e0823a6b7b05b8eeb04d",
+    "summaries.py": "e5c5925a136cf17e749327e1dfbfd24e9d4442efc327c680adae22c94bb454b8",
+    "integrity.py": "1edd3c89815cd6af07be22e50c0ed693147e543432a4aecc6e14417ff0c5e1b9",
+    "profiles.py": "3996239c9076974139d972c8a734e1941974140eb6af3d9fd9d00aea8752d9a8",
+    "case_prices.py": "bad6bf9cbe4b57d54fce942adb36b576f68c114ae831c6dc6dc416ea62e04f36"
+  },
+  "reproduction_notes": [
+    {
+      "script": "opportunity_test.py",
+      "quantity": "2024 prior IBB expected count",
+      "supplied_check": 43.148334,
+      "reproduced": 43.14552998565826,
+      "absolute_difference": 0.00280401434174,
+      "acceptance_tolerance": 0.005,
+      "reason": "Independent numerical coefficient refit; predictions at common coefficients agree at floating-point precision. Count, calibration direction, interval and HOLD decision unchanged."
+    }
+  ],
+  "numeric_reproduction": [
+    {
+      "table": "rolling_scores",
+      "max_score_or_hurdle_difference": 4.171666231200799e-05
+    },
+    {
+      "table": "challenger_1_2025",
+      "max_score_or_hurdle_difference": 4.884981308350689e-14
+    },
+    {
+      "table": "challenger_3_2025",
+      "max_score_or_hurdle_difference": 3.5560019086000594e-06
+    },
+    {
+      "table": "challenger_6_2025",
+      "max_score_or_hurdle_difference": 2.3872258258783585e-06
+    },
+    {
+      "table": "pitch_differences",
+      "max_score_or_hurdle_difference": 1.4711680199964213e-08
+    },
+    {
+      "table": "profile_validation",
+      "max_score_or_hurdle_difference": 8.998878031629687e-16
+    },
+    {
+      "table": "state_frontiers",
+      "max_score_or_hurdle_difference": 0.0
+    }
+  ],
+  "numeric_reproduction_scope": "Deterministic counts and identities reconcile. Prior optimization may vary slightly across Python/BLAS builds; current published tables use the reproduced environment rather than copied reference values."
+}

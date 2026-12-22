@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.retrosheet.org/gamelogs/gl2020.zip",
+  "retrieved_at_utc": "2026-12-17T22:14:42.826932+00:00",
+  "http_last_modified": "Fri, 11 Dec 2026 19:17:38 GMT",
+  "http_etag": "\"2af4a-662608b9afeec\"",
+  "bytes": 175946,
+  "sha256": "a25c9dca3083bd04820a63ac0c3045b167d2a648c3f428fa2c4732e40f027817",
+  "members": [
+    {
+      "name": "gl2020.txt",
+      "bytes": 972568
+    }
+  ],
+  "attempt": 1
+}
