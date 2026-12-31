@@ -8,7 +8,9 @@ This presentation delivers a **conditional player-by-state strategy** built dire
 
 ---
 
-## Slide 1 — Answer Up Front (2 min)
+Use slide 1 for the title and introductions. The timings below total 20 minutes. Reserve the roster on slide 10 for questions.
+
+## Slide 2 — Answer Up Front (2 min)
 
 **Headline:** A blanket power-to-contact switch hurts every one of the 27 hitters over a full season (−0.014 to −0.032 pp WP per turn). The **primary window** to consider trading home-run power for contact is **late, tied innings with a runner on third and fewer than two outs**; a **down-one, first-and-third, one-out** state can justify a narrower, double-play-sensitive exception (18/54 strict passes overall, 4/12 repeaters; Oneil Cruz vs. LHP retains +0.302 pp under combined stress). Low-leverage, bases-empty, two-out, and down-two controls stay firmly on HOA.
 
@@ -23,7 +25,7 @@ This presentation delivers a **conditional player-by-state strategy** built dire
 
 ---
 
-## Slide 2 — Why One Run Beats Season-Average Output: Full Run Distributions (3 min)
+## Slide 3 — Why One Run Beats Season-Average Output: Full Run Distributions (3 min)
 
 Season-long hitting value (neutral expected runs) prices every run equally. Late-game win probability does not. Under the exact same **−4 pp K / −1 pp HR ordinary-contact exchange** (full delivery, zero extra cost) for **Lawrence Butler** ([full_distributions_examples.csv](../results/strategy-v7/full_distributions_examples.csv)):
 
@@ -42,7 +44,7 @@ Season-long hitting value (neutral expected runs) prices every run equally. Late
 
 ---
 
-## Slide 3 — Game-State Decision Map (4 min)
+## Slide 4 — Game-State Decision Map (3 min)
 
 Combining the **1,440-row historical league frontier** (2015–2024) with the **12 standardized state families** (648 matchups across all 27 hitters × LHP/RHP in [state_decision_map.csv](../results/strategy-v7/state_decision_map.csv)):
 
@@ -73,7 +75,7 @@ Combining the **1,440-row historical league frontier** (2015–2024) with the **
 
 ---
 
-## Slide 4 — Which Hitters and What Target? (4 min)
+## Slide 5 — Which Hitters and What Target? (3 min)
 
 Standardized evaluation separates **conditional suitability** from **one-season schedule luck**. All 27 hitters have between 2 and 9 standardized matchups clearing the −4/−1 pp 12-endpoint test (**144/648 total**), so the critical differentiator is **observed adjustability evidence** paired with **same-dose combined stress** ([player_decision_summary.csv](../results/strategy-v7/player_decision_summary.csv), [player_adjustability.csv](../results/strategy-v7/player_adjustability.csv)):
 
@@ -89,7 +91,11 @@ Standardized evaluation separates **conditional suitability** from **one-season 
 - **Descriptive 2024-only practice candidates (6 hitters):** Pete Alonso, Willy Adames, Ian Happ, Randy Arozarena, Brent Rooker, Marcell Ozuna — met full-year 2024 shorter/flatter support without both-half replication.
 - **Negative mechanical controls (retain HOA unless tested):** **Pete Crow-Armstrong** clears 9/24 standardized matchups on paper, yet swings **+0.21 ft longer** and **+1.44 mph faster** with two strikes; **Kyle Schwarber** clears 8/24 mathematically but shows **+0.07 ft** longer swings in 2024. State leverage alone never proves a player can execute the adjustment.
 
-### Coach-Facing Action Card Example — Oneil Cruz (Low-Dose Practice Target)
+## Slide 6 — Practice targets for Cruz and Garcia (2 min)
+
+Both smaller-change examples assume one out in a tied bottom of the ninth against a right-hander. With second and third occupied, Adolis Garcia clears +0.316 points before adjusting for recalibration and intentional walks. That estimate falls to +0.159 points afterward. Compare it with Cruz below.
+
+### Oneil Cruz
 
 - **Trigger:** Bottom 9th tied, runners on 1st & 3rd, 1 out vs. RHP (plus LHP tied 1st & 3rd `+0.519 pp` and down-one 1st & 3rd `+0.302 pp` under combined stress).
 - **Observed adjustment evidence:** Largest repeated two-strike mechanical adjustment in the cohort (−0.49 ft swing length, −4.2° attack angle, −3.24 mph bat speed in 2024; confirmed −0.38 ft / −3.87° in 2025).
@@ -99,10 +105,10 @@ Standardized evaluation separates **conditional suitability** from **one-season 
 
 ---
 
-## Slide 5 — Historical Frequency & Hand-Specific Exposure (2 min)
+## Slide 7 — Historical Frequency & Hand-Specific Exposure (2 min)
 
 Across all **17,204 eligible 2025 starts** for the 27 hitters:
-- Across the 12 standardized templates, the 27 hitters logged **67 hand-specific comparable starts** in 2025 (586 total with 1 out and a runner on 3rd; **15** tied in the final home half, of which **6** ended in pitchless intentional walks).
+- Across the broader historical comparison groups for the 12 templates, the 27 hitters logged **67 hand-specific comparable starts** in 2025 (586 total with 1 out and a runner on 3rd; **15** tied in the bottom of the ninth or later including two bases-loaded starts, of which **6** ended in pitchless intentional walks).
 - Under the fixed −2/−0.5 pp reference dose, **2,600** starts are strictly positive (`> 1e-12`), **137** clear +0.10 pp, and **30** clear +0.30 pp under full delivery (7 of the 30 ended in pitchless IBBs; kept in the pre-turn denominator to prevent future leakage).
 - Under the progressive baseline multi-endpoint stress test, **4 actual 2025 starts** survive (**3 for Lawrence Butler**, **1 for Adolis Garcia**; continuous LP adds 2 contrast-only interior points for McMahon and Hernandez). Adding simultaneous weak-contact, walk-loss, attempt-cost, and calibrated non-IBB stress narrows those **4 actual starts to 1** (Lawrence Butler `TBA202506300:068`, **+0.348 pp**).
 - **Why zero 2025 actual survivors does not disqualify Cruz or Olson:** Exposure in one season is small-sample schedule noise (e.g., Butler had 0 vs. LHP and 1 vs. RHP in tied B9 2nd & 3rd). Conditional recommendations rest on state value plus adjustability evidence, not one-season schedule luck.
@@ -110,7 +116,7 @@ Across all **17,204 eligible 2025 starts** for the 27 hitters:
 
 ---
 
-## Slide 6 — Same-Dose Stress Tests & Key Risks (3 min)
+## Slide 8 — Same-Dose Stress Tests & Key Risks (3 min)
 
 Evaluating the exact same `−4/−1 pp` dose across all 12 endpoints under simultaneous conservative assumptions (`case_candidate_joint_stress_summary.csv`):
 
@@ -130,7 +136,7 @@ Evaluating the exact same `−4/−1 pp` dose across all 12 endpoints under simu
 
 ---
 
-## Slide 7 — Validation, Practice Protocol & Final Recommendation (2 min)
+## Slide 9 — Validation, Practice Protocol & Final Recommendation (2 min)
 
 - **Model validation ([decision_slice_validation.csv](../results/strategy-v7/decision_slice_validation.csv)):**
   - Contextual Dirichlet–Multinomial HOA beats cohort count priors on 2025 log loss (`2.31078` vs. `2.35182`); prior-only 3-family calibration improves log loss in **7/7** rolling seasons.
