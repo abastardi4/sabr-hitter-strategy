@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-30T21:14:39.530001+00:00",
+  "generated_at_utc": "2026-12-31T01:55:02.957931+00:00",
   "python": "3.14.0",
-  "platform": "macOS-14.7.1-arm64-arm-64bit-Mach-O",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
   "dependency_versions": {
-    "numpy": "2.3.5",
-    "pandas": "2.3.3",
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
     "scipy": "1.17.1",
     "scikit-learn": "1.8.0",
     "pyarrow": "23.0.1",
     "joblib": "1.5.3",
-    "matplotlib": "3.10.7",
+    "matplotlib": "3.10.8",
     "requests": "2.32.5",
     "threadpoolctl": "3.6.0"
   },
@@ -101,8 +101,8 @@
   "files": [
     {
       "path": ".github/workflows/ci.yml",
-      "bytes": 724,
-      "sha256": "582dcfb327a32f8d0fd4e3f10b8ac1cc81a3c5923d6dd723a548fa94d1b28c76"
+      "bytes": 771,
+      "sha256": "78e10d9259fc6f85e24dd1db6f6e0b9d9df53b47af05b078b033d45b15c7e736"
     },
     {
       "path": ".gitignore",
@@ -111,13 +111,13 @@
     },
     {
       "path": "Makefile",
-      "bytes": 727,
-      "sha256": "25cba100ce20038c72ea3ccc350ec8204d1d5a240e3f16bac6f156291a0b9697"
+      "bytes": 765,
+      "sha256": "d8217a6df9180464f6b944cd49f980c1cc99dde42613c7b13b42b94c06af95d8"
     },
     {
       "path": "README.md",
-      "bytes": 13065,
-      "sha256": "c7bf2bc4c67b13ee1bc15949dcbd4d5beea44de065abe775e63385833ff027b2"
+      "bytes": 13040,
+      "sha256": "6d6bd34512fef4a6d4a82ebf5f2494245fcc01780e056f259a171023522ad721"
     },
     {
       "path": "baselines/e50f7b1/source/config.json",
@@ -2861,8 +2861,8 @@
     },
     {
       "path": "docs/COMPLETE_EXPLAINER.md",
-      "bytes": 128169,
-      "sha256": "4a8ba006a1e7c22f30740967494717f1ac2bc7dad739a2289bd4b63b4b1e51b4"
+      "bytes": 37446,
+      "sha256": "73ca66dc485fee8cbff3a889d740d8ef845d074affcbea6cffeb73b1186887dc"
     },
     {
       "path": "docs/SABR_Hitter_Strategy_Presentation.pptx",
@@ -2871,23 +2871,23 @@
     },
     {
       "path": "docs/data_dictionary.md",
-      "bytes": 30216,
-      "sha256": "c74c873e2b6efb8acff8f56e26fbad93c23c9973db1c461d8b2c19187de86e03"
+      "bytes": 30429,
+      "sha256": "a740cca64de4461db3c740738cf4ad3dd2c2c2fbefd2812719657df5b2cd5f82"
     },
     {
       "path": "docs/findings.md",
-      "bytes": 28594,
-      "sha256": "fb26e9320bcee8c5149ac5835dd9dc1ba78d82a31bb359a8ba148398105b830a"
+      "bytes": 29309,
+      "sha256": "91998ab2fd465b2059990451ae37eebe9e41e8c0ffdf3e3529fb605e9af7e731"
     },
     {
       "path": "docs/methods.md",
-      "bytes": 29570,
-      "sha256": "f247039582b1e044c159a87803b69682f02fa5b940345e29d0b25dab41bb8a4e"
+      "bytes": 30061,
+      "sha256": "c9e78f1d9e4f0a07a5b6953e86c636998a558a3fadef44520bac64a9264946e0"
     },
     {
       "path": "docs/presentation.md",
-      "bytes": 16857,
-      "sha256": "cfee354182e98527d657b010af127f72bf80255f0974afad7b9327be9499b419"
+      "bytes": 17361,
+      "sha256": "b1953659f7114623cf05413a526f8fb6a76905be257fe895c4872925581061ee"
     },
     {
       "path": "docs/project_prompt.pdf",
@@ -6292,6 +6292,11 @@
       "path": "scripts/case_study/verify_saved.py",
       "bytes": 163,
       "sha256": "72732e38099c0dd75e8f02053dd00cf680e12a3e9e59cdc9d6a824daad09ed72"
+    },
+    {
+      "path": "scripts/check_explainer.py",
+      "bytes": 11238,
+      "sha256": "d780be9718b201c5778df9fa15f3cf219e917f62dd1d17f3aaa184a72edeec56"
     },
     {
       "path": "scripts/compare_objectives.py",

@@ -16,6 +16,7 @@ results:
 report:
 	$(PYTHON) -m sabr_strategy render --run-id $(RUN_ID)
 check:
+	$(PYTHON) scripts/check_explainer.py
 	$(PYTHON) -m sabr_strategy validate --run-id $(RUN_ID)
 	$(PYTHON) -m sabr_strategy check
 benchmark:

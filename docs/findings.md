@@ -129,8 +129,10 @@ Every one of the 27 case hitters receives a reasoned conditional tier, combined-
 
 All **17,204 eligible 2025 batting turns** for the 27 hitters remain in the actual opportunity denominator (16,502 have full absolute baseline/candidate values; 702 are contrast-only; marginal pricing reconciles with full branch evaluation to `1.1 × 10⁻¹⁶` WP).
 
-- **Narrow real-game exposure:** Across the 12 standardized templates, the 27 hitters logged **67** comparable hand-specific starts in 2025 (586 total with 1 out and a runner on 3rd; **15** tied in the final home half, of which **6** ended in pitchless IBBs; **5** with third alone). Over a full 2025 season state mix, applying `−2 pp K / −0.5 pp HR` unconditionally produces a **negative average WP change for all 27 hitters** (−0.014 to −0.032 pp per turn).
+- **Narrow real-game exposure:** Across the comparison groups for the 12 templates, the 27 hitters logged **67** comparable hand-specific starts in 2025 (586 total with 1 out and a runner on 3rd; **15** tied in the bottom of the ninth or later, of which **6** ended in pitchless IBBs; **5** with third alone). Over a full 2025 season state mix, applying `−2 pp K / −0.5 pp HR` unconditionally produces a **negative average WP change for all 27 hitters** (−0.014 to −0.032 pp per turn).
 - **Threshold curve (full delivery, zero cost):** **2,600** starts exceed `1e-12` WP at the fixed `−2 / −0.5 pp` dose (`4,392` have some strict dose in the 54-grid; `843` among repeaters; `305` ordinary+ground repeaters), **137** clear `+0.10 pp` (`943` / `195` / `62`), and **30** clear `+0.30 pp` (`157` / `38` / `16`). At 75% delivered / 10% adverse, the repeated-mechanics strict counts are **817 / 136 / 20 / 8 / 0** across `>0 / 0.10 / 0.30 / 0.50 / 1.00 pp`.
+
+The [historical comparison rules](../src/sabr_strategy/policy/case_matrix.py) group early situations across innings 1–4 and include extra innings for the last-home-half families. The 15 tied starts with one out and third occupied include two with the bases loaded. The three matching one-out families account for the other 13 (5 third alone, 5 first and third, 3 second and third). The 67 comparable starts also include other runner and out combinations.
 
 ### Separating Win Maximization from Strict Sacrifice (`objective_comparison.csv`)
 
@@ -143,6 +145,8 @@ All **17,204 eligible 2025 batting turns** for the 27 hitters remain in the actu
 | 0 / 100 / 0% | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ### Same-Dose Joint Extended Stress (`case_candidate_joint_stress_summary.csv`)
+
+Each row below reuses the same two groups. The rows describe alternative assumptions, so the counts need not decrease from one row to the next. The last column gives the smallest worst-case gain in each group, including failures.
 
 Evaluating the **31** baseline conditional matchups and **4** actual 2025 survivors at the exact same `−4 pp K / −1 pp HR` dose across all 12 endpoints (`{ordinary, ground} × {tree, stationary} × {100%, 75/25, 75/10}`) separates individual stress effects from simultaneous conservative assumptions (never mixing favorable endpoints across doses or models):
 
